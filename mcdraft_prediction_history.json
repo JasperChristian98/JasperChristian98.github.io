@@ -576,6 +576,78 @@
           "team2_high": 52.0
         }
       ]
+    },
+    "14": {
+      "captured_at": "2026-12-02T07:31:46.131533+00:00",
+      "deadline": "2026-12-05T11:00:00+00:00",
+      "model_version": "mcdraft-forecast-original-v1",
+      "fixtures": [
+        {
+          "team1": "Buendophilia",
+          "team2": "No Weimann No Cry",
+          "team1_win": 64.29825875729173,
+          "draw": 2.3578572591306486,
+          "team2_win": 33.343883983577605,
+          "team1_mean": 44.0782,
+          "team2_mean": 35.4254,
+          "team1_low": 28.0,
+          "team1_high": 60.0,
+          "team2_low": 22.0,
+          "team2_high": 49.0
+        },
+        {
+          "team1": "Jacquet Potato",
+          "team2": "danny’s doggy dudes",
+          "team1_win": 44.70130017148372,
+          "draw": 2.6441136616868657,
+          "team2_win": 52.65458616682941,
+          "team1_mean": 39.9999,
+          "team2_mean": 41.8207,
+          "team1_low": 26.0,
+          "team1_high": 54.0,
+          "team2_low": 28.0,
+          "team2_high": 55.0
+        },
+        {
+          "team1": "Kamararama FC",
+          "team2": "NoRSNoRB No Chance",
+          "team1_win": 45.02623987168267,
+          "draw": 2.512590449701577,
+          "team2_win": 52.461169678615754,
+          "team1_mean": 35.2903,
+          "team2_mean": 37.2913,
+          "team1_low": 20.0,
+          "team1_high": 51.0,
+          "team2_low": 23.0,
+          "team2_high": 51.0
+        },
+        {
+          "team1": "PAUer Rangers",
+          "team2": "Ollie Gonna Squashya",
+          "team1_win": 53.87697837233975,
+          "draw": 2.3810672377162883,
+          "team2_win": 43.74195438994397,
+          "team1_mean": 38.6237,
+          "team2_mean": 35.8541,
+          "team1_low": 22.0,
+          "team1_high": 55.0,
+          "team2_low": 22.0,
+          "team2_high": 50.0
+        },
+        {
+          "team1": "Backstreet Moyes",
+          "team2": "Jaap? Best Stam",
+          "team1_win": 52.54627293342976,
+          "draw": 2.458433833001752,
+          "team2_win": 44.99529323356848,
+          "team1_mean": 40.5975,
+          "team2_mean": 38.1957,
+          "team1_low": 23.0,
+          "team1_high": 58.0,
+          "team2_low": 23.0,
+          "team2_high": 54.0
+        }
+      ]
     }
   }
 }
