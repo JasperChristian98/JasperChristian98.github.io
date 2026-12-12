@@ -678,3 +678,6 @@
 677,Jones,677,Jones,,,MATCH / UNVERIFIED,no,Suggestions use unique exact normalized names ONLY; verify manually.
 678,Chambers,678,Chambers,,,MATCH / UNVERIFIED,no,Suggestions use unique exact normalized names ONLY; verify manually.
 679,McDonnell,679,McDonnell,,,MATCH / UNVERIFIED,no,Suggestions use unique exact normalized names ONLY; verify manually.
+680,Casey,680,Casey,,,MATCH / UNVERIFIED,no,Suggestions use unique exact normalized names ONLY; verify manually.
+681,Ndiaye,681,Bernardinho Cá,,,NAME MISMATCH - CHECK,no,Suggestions use unique exact normalized names ONLY; verify manually.
+682,Bernardinho Cá,682,Ndiaye,681,Bernardinho Cá,NAME MISMATCH - CHECK,no,Suggestions use unique exact normalized names ONLY; verify manually.
