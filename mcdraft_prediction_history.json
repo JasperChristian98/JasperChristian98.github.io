@@ -792,6 +792,78 @@
           "team2_high": 58.0
         }
       ]
+    },
+    "17": {
+      "captured_at": "2026-12-19T15:37:07.841659+00:00",
+      "deadline": "2026-12-26T11:00:00+00:00",
+      "model_version": "mcdraft-forecast-original-v1",
+      "fixtures": [
+        {
+          "team1": "No Weimann No Cry",
+          "team2": "Jaap? Best Stam",
+          "team1_win": 44.06,
+          "draw": 2.62,
+          "team2_win": 53.32,
+          "team1_mean": 37.8304,
+          "team2_mean": 39.754,
+          "team1_low": 24.0,
+          "team1_high": 51.0,
+          "team2_low": 24.0,
+          "team2_high": 56.0
+        },
+        {
+          "team1": "Ollie Gonna Squashya",
+          "team2": "Backstreet Moyes",
+          "team1_win": 56.18,
+          "draw": 1.98,
+          "team2_win": 41.84,
+          "team1_mean": 42.0602,
+          "team2_mean": 38.8665,
+          "team1_low": 27.0,
+          "team1_high": 57.0,
+          "team2_low": 22.0,
+          "team2_high": 56.0
+        },
+        {
+          "team1": "NoRSNoRB No Chance",
+          "team2": "PAUer Rangers",
+          "team1_win": 46.0,
+          "draw": 2.46,
+          "team2_win": 51.54,
+          "team1_mean": 35.0008,
+          "team2_mean": 36.2164,
+          "team1_low": 20.0,
+          "team1_high": 50.0,
+          "team2_low": 20.0,
+          "team2_high": 53.0
+        },
+        {
+          "team1": "danny’s doggy dudes",
+          "team2": "Kamararama FC",
+          "team1_win": 46.58,
+          "draw": 2.09,
+          "team2_win": 51.33,
+          "team1_mean": 40.045,
+          "team2_mean": 41.0789,
+          "team1_low": 23.0,
+          "team1_high": 57.0,
+          "team2_low": 24.0,
+          "team2_high": 58.0
+        },
+        {
+          "team1": "Buendophilia",
+          "team2": "Jacquet Potato",
+          "team1_win": 60.22,
+          "draw": 2.5,
+          "team2_win": 37.28,
+          "team1_mean": 40.2628,
+          "team2_mean": 35.2735,
+          "team1_low": 24.0,
+          "team1_high": 57.0,
+          "team2_low": 21.0,
+          "team2_high": 50.0
+        }
+      ]
     }
   }
 }
