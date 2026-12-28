@@ -3916,6 +3916,370 @@
         "volatility": 8.919781387455636,
         "recent_avg": 36.666666666666664
       }
+    },
+    "17": {
+      "No Weimann No Cry": {
+        "tags": [
+          {
+            "name": "XI Surgeon",
+            "description": "Consistently converts a high share of the squad's available points into the starting XI."
+          },
+          {
+            "name": "Waiver Hawk",
+            "description": "Makes roster changes aggressively and keeps working the market."
+          },
+          {
+            "name": "Tinkerman",
+            "description": "Treats the squad sheet as a living document and rarely leaves the roster alone for long."
+          },
+          {
+            "name": "Transfer Diplomat",
+            "description": "Regularly gets deals over the line with other managers rather than relying only on waivers."
+          },
+          {
+            "name": "Steamroller",
+            "description": "Has won 4 consecutive matches."
+          }
+        ],
+        "activity_per_gw": 2.2941176470588234,
+        "pickups": 33,
+        "trades": 6,
+        "efficiency": 95.77094762141044,
+        "bench_per_gw": 4.352941176470588,
+        "volatility": 8.376933232431952,
+        "recent_avg": 42.666666666666664
+      },
+      "Kamararama FC": {
+        "tags": [
+          {
+            "name": "Waiver Hawk",
+            "description": "Makes roster changes aggressively and keeps working the market."
+          },
+          {
+            "name": "Tinkerman",
+            "description": "Treats the squad sheet as a living document and rarely leaves the roster alone for long."
+          },
+          {
+            "name": "Bench Gambler",
+            "description": "Carries productive depth but frequently leaves useful points on the bench."
+          },
+          {
+            "name": "Transfer Diplomat",
+            "description": "Regularly gets deals over the line with other managers rather than relying only on waivers."
+          },
+          {
+            "name": "Steamroller",
+            "description": "Has won 8 consecutive matches."
+          },
+          {
+            "name": "Half-Century Club",
+            "description": "Has scored 50+ in 6 gameweeks."
+          },
+          {
+            "name": "Box Office",
+            "description": "Has topped the weekly scoring in 2 gameweeks."
+          }
+        ],
+        "activity_per_gw": 2.235294117647059,
+        "pickups": 21,
+        "trades": 15,
+        "efficiency": 88.64477663950292,
+        "bench_per_gw": 8.470588235294118,
+        "volatility": 12.058106147958416,
+        "recent_avg": 51.666666666666664
+      },
+      "PAUer Rangers": {
+        "tags": [
+          {
+            "name": "Tinkerman",
+            "description": "Treats the squad sheet as a living document and rarely leaves the roster alone for long."
+          },
+          {
+            "name": "Bench Gambler",
+            "description": "Carries productive depth but frequently leaves useful points on the bench."
+          },
+          {
+            "name": "Mad Scientist",
+            "description": "High activity and volatile results: lots of experimentation, occasionally followed by smoke."
+          },
+          {
+            "name": "Steamroller",
+            "description": "Has won 3 consecutive matches."
+          },
+          {
+            "name": "Half-Century Club",
+            "description": "Has scored 50+ in 4 gameweeks."
+          },
+          {
+            "name": "Box Office",
+            "description": "Has topped the weekly scoring in 2 gameweeks."
+          }
+        ],
+        "activity_per_gw": 1.8823529411764706,
+        "pickups": 30,
+        "trades": 2,
+        "efficiency": 89.82058062066673,
+        "bench_per_gw": 8.294117647058824,
+        "volatility": 10.866920695299283,
+        "recent_avg": 43.666666666666664
+      },
+      "Backstreet Moyes": {
+        "tags": [
+          {
+            "name": "XI Surgeon",
+            "description": "Consistently converts a high share of the squad's available points into the starting XI."
+          },
+          {
+            "name": "Ceiling Chaser",
+            "description": "Regularly gets high-upside players into the XI when they hit."
+          },
+          {
+            "name": "Steamroller",
+            "description": "Has won 3 consecutive matches."
+          },
+          {
+            "name": "Half-Century Club",
+            "description": "Has scored 50+ in 7 gameweeks."
+          },
+          {
+            "name": "Box Office",
+            "description": "Has topped the weekly scoring in 3 gameweeks."
+          },
+          {
+            "name": "Social Climber",
+            "description": "Has won Improver of the Week more than once."
+          }
+        ],
+        "activity_per_gw": 1.0,
+        "pickups": 15,
+        "trades": 2,
+        "efficiency": 97.2170722125334,
+        "bench_per_gw": 3.588235294117647,
+        "volatility": 11.14733043282322,
+        "recent_avg": 47.0
+      },
+      "Jaap? Best Stam": {
+        "tags": [
+          {
+            "name": "Waiver Hawk",
+            "description": "Makes roster changes aggressively and keeps working the market."
+          },
+          {
+            "name": "Tinkerman",
+            "description": "Treats the squad sheet as a living document and rarely leaves the roster alone for long."
+          },
+          {
+            "name": "Transfer Diplomat",
+            "description": "Regularly gets deals over the line with other managers rather than relying only on waivers."
+          },
+          {
+            "name": "Mad Scientist",
+            "description": "High activity and volatile results: lots of experimentation, occasionally followed by smoke."
+          },
+          {
+            "name": "Steamroller",
+            "description": "Has won 3 consecutive matches."
+          },
+          {
+            "name": "Half-Century Club",
+            "description": "Has scored 50+ in 3 gameweeks."
+          },
+          {
+            "name": "Box Office",
+            "description": "Has topped the weekly scoring in 2 gameweeks."
+          },
+          {
+            "name": "Social Climber",
+            "description": "Has won Improver of the Week more than once."
+          }
+        ],
+        "activity_per_gw": 2.5294117647058822,
+        "pickups": 36,
+        "trades": 7,
+        "efficiency": 88.73841099453365,
+        "bench_per_gw": 7.705882352941177,
+        "volatility": 11.18266082442756,
+        "recent_avg": 33.333333333333336
+      },
+      "Ollie Gonna Squashya": {
+        "tags": [
+          {
+            "name": "Bench Gambler",
+            "description": "Carries productive depth but frequently leaves useful points on the bench."
+          },
+          {
+            "name": "Luxury Problems",
+            "description": "Owns enough depth to strand points on the bench while still selecting efficiently."
+          },
+          {
+            "name": "Waiver Goblin",
+            "description": "Lives in the free-agent pool and would rather rummage through waivers than negotiate a trade."
+          },
+          {
+            "name": "On the Charge",
+            "description": "Recent scoring is running clearly above the season baseline."
+          },
+          {
+            "name": "Half-Century Club",
+            "description": "Has scored 50+ in 5 gameweeks."
+          },
+          {
+            "name": "Social Climber",
+            "description": "Has won Improver of the Week more than once."
+          }
+        ],
+        "activity_per_gw": 0.47058823529411764,
+        "pickups": 8,
+        "trades": 0,
+        "efficiency": 91.01939321884858,
+        "bench_per_gw": 8.235294117647058,
+        "volatility": 9.455413491257664,
+        "recent_avg": 49.0
+      },
+      "NoRSNoRB No Chance": {
+        "tags": [
+          {
+            "name": "Bench Gambler",
+            "description": "Carries productive depth but frequently leaves useful points on the bench."
+          },
+          {
+            "name": "Transfer Diplomat",
+            "description": "Regularly gets deals over the line with other managers rather than relying only on waivers."
+          },
+          {
+            "name": "Searching for Form",
+            "description": "Recent scoring has slipped below the team's season baseline."
+          },
+          {
+            "name": "Box Office",
+            "description": "Has topped the weekly scoring in 2 gameweeks."
+          },
+          {
+            "name": "Social Climber",
+            "description": "Has won Improver of the Week more than once."
+          }
+        ],
+        "activity_per_gw": 0.9411764705882353,
+        "pickups": 13,
+        "trades": 3,
+        "efficiency": 88.50757938913554,
+        "bench_per_gw": 7.9411764705882355,
+        "volatility": 9.467482135873274,
+        "recent_avg": 27.0
+      },
+      "danny\u2019s doggy dudes": {
+        "tags": [
+          {
+            "name": "Waiver Hawk",
+            "description": "Makes roster changes aggressively and keeps working the market."
+          },
+          {
+            "name": "Tinkerman",
+            "description": "Treats the squad sheet as a living document and rarely leaves the roster alone for long."
+          },
+          {
+            "name": "Transfer Diplomat",
+            "description": "Regularly gets deals over the line with other managers rather than relying only on waivers."
+          },
+          {
+            "name": "Hot Hand Merchant",
+            "description": "Recent moves and selections have coincided with a sharp scoring upswing."
+          },
+          {
+            "name": "Half-Century Club",
+            "description": "Has scored 50+ in 3 gameweeks."
+          },
+          {
+            "name": "Box Office",
+            "description": "Has topped the weekly scoring in 3 gameweeks."
+          }
+        ],
+        "activity_per_gw": 2.5294117647058822,
+        "pickups": 36,
+        "trades": 7,
+        "efficiency": 91.87807613329059,
+        "bench_per_gw": 5.764705882352941,
+        "volatility": 12.179454024956158,
+        "recent_avg": 51.0
+      },
+      "Buendophilia": {
+        "tags": [
+          {
+            "name": "Bench Gambler",
+            "description": "Carries productive depth but frequently leaves useful points on the bench."
+          },
+          {
+            "name": "Hot Hand Merchant",
+            "description": "Recent moves and selections have coincided with a sharp scoring upswing."
+          },
+          {
+            "name": "On the Charge",
+            "description": "Recent scoring is running clearly above the season baseline."
+          },
+          {
+            "name": "Steamroller",
+            "description": "Has won 4 consecutive matches."
+          },
+          {
+            "name": "Half-Century Club",
+            "description": "Has scored 50+ in 6 gameweeks."
+          },
+          {
+            "name": "Box Office",
+            "description": "Has topped the weekly scoring in 2 gameweeks."
+          },
+          {
+            "name": "Social Climber",
+            "description": "Has won Improver of the Week more than once."
+          }
+        ],
+        "activity_per_gw": 0.7058823529411765,
+        "pickups": 10,
+        "trades": 2,
+        "efficiency": 89.89289823614746,
+        "bench_per_gw": 7.9411764705882355,
+        "volatility": 12.819751197322265,
+        "recent_avg": 59.333333333333336
+      },
+      "Jacquet Potato": {
+        "tags": [
+          {
+            "name": "XI Surgeon",
+            "description": "Consistently converts a high share of the squad's available points into the starting XI."
+          },
+          {
+            "name": "Waiver Goblin",
+            "description": "Lives in the free-agent pool and would rather rummage through waivers than negotiate a trade."
+          },
+          {
+            "name": "Lean Bench",
+            "description": "Gets relatively little scoring stranded among the substitutes."
+          },
+          {
+            "name": "Searching for Form",
+            "description": "Recent scoring has slipped below the team's season baseline."
+          },
+          {
+            "name": "Steamroller",
+            "description": "Has won 3 consecutive matches."
+          },
+          {
+            "name": "Box Office",
+            "description": "Has topped the weekly scoring in 2 gameweeks."
+          },
+          {
+            "name": "Social Climber",
+            "description": "Has won Improver of the Week more than once."
+          }
+        ],
+        "activity_per_gw": 0.47058823529411764,
+        "pickups": 8,
+        "trades": 0,
+        "efficiency": 98.16888977054153,
+        "bench_per_gw": 1.1176470588235294,
+        "volatility": 9.323483020853226,
+        "recent_avg": 33.333333333333336
+      }
     }
   }
 }
