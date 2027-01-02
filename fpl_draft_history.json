@@ -34558,7 +34558,7 @@
               "team": "Brighton",
               "position": "MID",
               "points": 9,
-              "in_dreamteam": true,
+              "in_dreamteam": false,
               "is_captain": false,
               "is_vice_captain": false,
               "minutes": 88
@@ -34619,11 +34619,11 @@
               "web_name": "Leno",
               "team": "Fulham",
               "position": "GKP",
-              "points": 7,
+              "points": 2,
               "in_dreamteam": false,
               "is_captain": false,
               "is_vice_captain": false,
-              "minutes": 66
+              "minutes": 90
             },
             {
               "element_id": 552,
@@ -34664,8 +34664,8 @@
           ],
           "gw_points": 16,
           "live_points": 4,
-          "bench_points": 7,
-          "dreamteam_starters": 1
+          "bench_points": 2,
+          "dreamteam_starters": 0
         },
         "87744": {
           "manager": "Kamararama FC",
@@ -34680,7 +34680,7 @@
               "in_dreamteam": true,
               "is_captain": false,
               "is_vice_captain": false,
-              "minutes": 68
+              "minutes": 90
             },
             {
               "element_id": 113,
@@ -34784,11 +34784,11 @@
               "web_name": "Mac Allister",
               "team": "Liverpool",
               "position": "MID",
-              "points": 1,
+              "points": 8,
               "in_dreamteam": false,
               "is_captain": false,
               "is_vice_captain": false,
-              "minutes": 70
+              "minutes": 90
             },
             {
               "element_id": 411,
@@ -34838,7 +34838,7 @@
               "in_dreamteam": false,
               "is_captain": false,
               "is_vice_captain": false,
-              "minutes": 68
+              "minutes": 75
             },
             {
               "element_id": 582,
@@ -34853,7 +34853,7 @@
               "minutes": 0
             }
           ],
-          "gw_points": 35,
+          "gw_points": 42,
           "live_points": 4,
           "bench_points": 2,
           "dreamteam_starters": 1
@@ -34883,7 +34883,7 @@
               "in_dreamteam": false,
               "is_captain": false,
               "is_vice_captain": false,
-              "minutes": 70
+              "minutes": 83
             },
             {
               "element_id": 114,
@@ -34951,11 +34951,11 @@
               "web_name": "Wirtz",
               "team": "Liverpool",
               "position": "MID",
-              "points": 6,
+              "points": 5,
               "in_dreamteam": false,
               "is_captain": false,
               "is_vice_captain": false,
-              "minutes": 70
+              "minutes": 90
             },
             {
               "element_id": 45,
@@ -34979,7 +34979,7 @@
               "in_dreamteam": false,
               "is_captain": false,
               "is_vice_captain": false,
-              "minutes": 4
+              "minutes": 26
             },
             {
               "element_id": 106,
@@ -34987,11 +34987,11 @@
               "web_name": "Thiago",
               "team": "Brentford",
               "position": "FWD",
-              "points": 12,
+              "points": 16,
               "in_dreamteam": true,
               "is_captain": false,
               "is_vice_captain": false,
-              "minutes": 69
+              "minutes": 90
             }
           ],
           "bench": [
@@ -35017,7 +35017,7 @@
               "in_dreamteam": false,
               "is_captain": false,
               "is_vice_captain": false,
-              "minutes": 66
+              "minutes": 70
             },
             {
               "element_id": 503,
@@ -35044,7 +35044,7 @@
               "minutes": 0
             }
           ],
-          "gw_points": 25,
+          "gw_points": 28,
           "live_points": 3,
           "bench_points": 2,
           "dreamteam_starters": 1
@@ -35074,7 +35074,7 @@
               "in_dreamteam": false,
               "is_captain": false,
               "is_vice_captain": false,
-              "minutes": 65
+              "minutes": 90
             },
             {
               "element_id": 112,
@@ -35094,11 +35094,11 @@
               "web_name": "Van den Berg",
               "team": "Brentford",
               "position": "DEF",
-              "points": 1,
+              "points": 0,
               "in_dreamteam": false,
               "is_captain": false,
               "is_vice_captain": false,
-              "minutes": 69
+              "minutes": 90
             },
             {
               "element_id": 279,
@@ -35106,11 +35106,11 @@
               "web_name": "Ajayi",
               "team": "Hull City",
               "position": "DEF",
-              "points": 15,
+              "points": 17,
               "in_dreamteam": true,
               "is_captain": false,
               "is_vice_captain": false,
-              "minutes": 65
+              "minutes": 90
             },
             {
               "element_id": 286,
@@ -35118,11 +35118,11 @@
               "web_name": "Belloumi",
               "team": "Hull City",
               "position": "MID",
-              "points": 0,
+              "points": 1,
               "in_dreamteam": false,
               "is_captain": false,
               "is_vice_captain": false,
-              "minutes": 0
+              "minutes": 19
             },
             {
               "element_id": 399,
@@ -35146,7 +35146,7 @@
               "in_dreamteam": false,
               "is_captain": false,
               "is_vice_captain": false,
-              "minutes": 13
+              "minutes": 34
             },
             {
               "element_id": 453,
@@ -35192,11 +35192,11 @@
               "web_name": "Henderson",
               "team": "Crystal Palace",
               "position": "GKP",
-              "points": 2,
+              "points": 0,
               "in_dreamteam": false,
               "is_captain": false,
               "is_vice_captain": false,
-              "minutes": 69
+              "minutes": 90
             },
             {
               "element_id": 159,
@@ -35235,9 +35235,9 @@
               "minutes": 0
             }
           ],
-          "gw_points": 20.0,
+          "gw_points": 22.0,
           "live_points": 1,
-          "bench_points": 2.0,
+          "bench_points": 0.0,
           "dreamteam_starters": 1
         },
         "89446": {
@@ -35249,11 +35249,11 @@
               "web_name": "Kelleher",
               "team": "Brentford",
               "position": "GKP",
-              "points": 2,
+              "points": 1,
               "in_dreamteam": false,
               "is_captain": false,
               "is_vice_captain": false,
-              "minutes": 69
+              "minutes": 90
             },
             {
               "element_id": 390,
@@ -35285,11 +35285,11 @@
               "web_name": "Araujo",
               "team": "Liverpool",
               "position": "DEF",
-              "points": 2,
+              "points": 3,
               "in_dreamteam": false,
               "is_captain": false,
               "is_vice_captain": false,
-              "minutes": 70
+              "minutes": 90
             },
             {
               "element_id": 200,
@@ -35309,11 +35309,11 @@
               "web_name": "O'Nien",
               "team": "Sunderland",
               "position": "DEF",
-              "points": 2,
+              "points": 1,
               "in_dreamteam": false,
               "is_captain": false,
               "is_vice_captain": false,
-              "minutes": 65
+              "minutes": 90
             },
             {
               "element_id": 40,
@@ -35337,7 +35337,7 @@
               "in_dreamteam": false,
               "is_captain": false,
               "is_vice_captain": false,
-              "minutes": 66
+              "minutes": 87
             },
             {
               "element_id": 515,
@@ -35361,7 +35361,7 @@
               "in_dreamteam": false,
               "is_captain": false,
               "is_vice_captain": false,
-              "minutes": 66
+              "minutes": 90
             },
             {
               "element_id": 379,
@@ -35399,7 +35399,7 @@
               "in_dreamteam": false,
               "is_captain": false,
               "is_vice_captain": false,
-              "minutes": 70
+              "minutes": 79
             },
             {
               "element_id": 636,
@@ -35407,11 +35407,11 @@
               "web_name": "Osorio",
               "team": "Crystal Palace",
               "position": "MID",
-              "points": 11,
+              "points": 10,
               "in_dreamteam": true,
               "is_captain": false,
               "is_vice_captain": false,
-              "minutes": 69
+              "minutes": 80
             },
             {
               "element_id": 439,
@@ -35426,9 +35426,9 @@
               "minutes": 0
             }
           ],
-          "gw_points": 12.0,
+          "gw_points": 11.0,
           "live_points": 0,
-          "bench_points": 13.0,
+          "bench_points": 12.0,
           "dreamteam_starters": 0
         },
         "150925": {
@@ -35456,7 +35456,7 @@
               "in_dreamteam": false,
               "is_captain": false,
               "is_vice_captain": false,
-              "minutes": 68
+              "minutes": 90
             },
             {
               "element_id": 533,
@@ -35468,7 +35468,7 @@
               "in_dreamteam": false,
               "is_captain": false,
               "is_vice_captain": false,
-              "minutes": 65
+              "minutes": 75
             },
             {
               "element_id": 173,
@@ -35476,11 +35476,11 @@
               "web_name": "Thomas",
               "team": "Coventry City",
               "position": "DEF",
-              "points": 4,
+              "points": 3,
               "in_dreamteam": false,
               "is_captain": false,
               "is_vice_captain": false,
-              "minutes": 70
+              "minutes": 90
             },
             {
               "element_id": 426,
@@ -35504,7 +35504,7 @@
               "in_dreamteam": false,
               "is_captain": false,
               "is_vice_captain": false,
-              "minutes": 4
+              "minutes": 26
             },
             {
               "element_id": 155,
@@ -35552,7 +35552,7 @@
               "in_dreamteam": false,
               "is_captain": false,
               "is_vice_captain": false,
-              "minutes": 70
+              "minutes": 90
             },
             {
               "element_id": 553,
@@ -35564,7 +35564,7 @@
               "in_dreamteam": false,
               "is_captain": false,
               "is_vice_captain": false,
-              "minutes": 65
+              "minutes": 90
             }
           ],
           "bench": [
@@ -35578,7 +35578,7 @@
               "in_dreamteam": false,
               "is_captain": false,
               "is_vice_captain": false,
-              "minutes": 65
+              "minutes": 90
             },
             {
               "element_id": 98,
@@ -35586,11 +35586,11 @@
               "web_name": "Janelt",
               "team": "Brentford",
               "position": "MID",
-              "points": 7,
+              "points": 6,
               "in_dreamteam": false,
               "is_captain": false,
               "is_vice_captain": false,
-              "minutes": 69
+              "minutes": 90
             },
             {
               "element_id": 282,
@@ -35617,9 +35617,9 @@
               "minutes": 0
             }
           ],
-          "gw_points": 23.0,
+          "gw_points": 22.0,
           "live_points": 2,
-          "bench_points": 16.0,
+          "bench_points": 15.0,
           "dreamteam_starters": 0
         },
         "204850": {
@@ -35635,7 +35635,7 @@
               "in_dreamteam": false,
               "is_captain": false,
               "is_vice_captain": false,
-              "minutes": 66
+              "minutes": 90
             },
             {
               "element_id": 87,
@@ -35643,11 +35643,11 @@
               "web_name": "Ajer",
               "team": "Brentford",
               "position": "DEF",
-              "points": 1,
+              "points": 0,
               "in_dreamteam": false,
               "is_captain": false,
               "is_vice_captain": false,
-              "minutes": 69
+              "minutes": 90
             },
             {
               "element_id": 391,
@@ -35671,7 +35671,7 @@
               "in_dreamteam": false,
               "is_captain": false,
               "is_vice_captain": false,
-              "minutes": 65
+              "minutes": 90
             },
             {
               "element_id": 469,
@@ -35679,11 +35679,11 @@
               "web_name": "N.Williams",
               "team": "Nott'm Forest",
               "position": "DEF",
-              "points": 6,
-              "in_dreamteam": false,
+              "points": 17,
+              "in_dreamteam": true,
               "is_captain": false,
               "is_vice_captain": false,
-              "minutes": 66
+              "minutes": 90
             },
             {
               "element_id": 236,
@@ -35707,7 +35707,7 @@
               "in_dreamteam": false,
               "is_captain": false,
               "is_vice_captain": false,
-              "minutes": 69
+              "minutes": 90
             },
             {
               "element_id": 129,
@@ -35769,7 +35769,7 @@
               "in_dreamteam": false,
               "is_captain": false,
               "is_vice_captain": false,
-              "minutes": 70
+              "minutes": 90
             },
             {
               "element_id": 233,
@@ -35789,11 +35789,11 @@
               "web_name": "Yeremy",
               "team": "Crystal Palace",
               "position": "MID",
-              "points": 8,
-              "in_dreamteam": false,
+              "points": 12,
+              "in_dreamteam": true,
               "is_captain": false,
               "is_vice_captain": false,
-              "minutes": 69
+              "minutes": 90
             },
             {
               "element_id": 401,
@@ -35808,10 +35808,10 @@
               "minutes": 0
             }
           ],
-          "gw_points": 31,
+          "gw_points": 41,
           "live_points": 2,
-          "bench_points": 11,
-          "dreamteam_starters": 0
+          "bench_points": 15,
+          "dreamteam_starters": 1
         },
         "205209": {
           "manager": "danny’s doggy dudes",
@@ -35826,7 +35826,7 @@
               "in_dreamteam": false,
               "is_captain": false,
               "is_vice_captain": false,
-              "minutes": 65
+              "minutes": 90
             },
             {
               "element_id": 599,
@@ -35862,7 +35862,7 @@
               "in_dreamteam": false,
               "is_captain": false,
               "is_vice_captain": false,
-              "minutes": 68
+              "minutes": 90
             },
             {
               "element_id": 6,
@@ -35882,11 +35882,11 @@
               "web_name": "Murillo",
               "team": "Nott'm Forest",
               "position": "DEF",
-              "points": 6,
+              "points": 8,
               "in_dreamteam": false,
               "is_captain": false,
               "is_vice_captain": false,
-              "minutes": 66
+              "minutes": 90
             },
             {
               "element_id": 123,
@@ -35906,11 +35906,11 @@
               "web_name": "Ødegaard",
               "team": "Arsenal",
               "position": "MID",
-              "points": 11,
+              "points": 16,
               "in_dreamteam": true,
               "is_captain": false,
               "is_vice_captain": false,
-              "minutes": 68
+              "minutes": 87
             },
             {
               "element_id": 96,
@@ -35922,7 +35922,7 @@
               "in_dreamteam": false,
               "is_captain": false,
               "is_vice_captain": false,
-              "minutes": 69
+              "minutes": 78
             },
             {
               "element_id": 105,
@@ -35930,11 +35930,11 @@
               "web_name": "Anthony",
               "team": "Brentford",
               "position": "MID",
-              "points": 7,
-              "in_dreamteam": false,
+              "points": 10,
+              "in_dreamteam": true,
               "is_captain": false,
               "is_vice_captain": false,
-              "minutes": 69
+              "minutes": 83
             },
             {
               "element_id": 166,
@@ -35999,10 +35999,10 @@
               "minutes": 0
             }
           ],
-          "gw_points": 44.0,
+          "gw_points": 54.0,
           "live_points": 2,
           "bench_points": 0.0,
-          "dreamteam_starters": 1
+          "dreamteam_starters": 2
         },
         "209204": {
           "manager": "Buendophilia",
@@ -36073,11 +36073,11 @@
               "web_name": "Bruno G.",
               "team": "Arsenal",
               "position": "MID",
-              "points": 0,
+              "points": 1,
               "in_dreamteam": false,
               "is_captain": false,
               "is_vice_captain": false,
-              "minutes": 0
+              "minutes": 2
             },
             {
               "element_id": 53,
@@ -36101,7 +36101,7 @@
               "in_dreamteam": false,
               "is_captain": false,
               "is_vice_captain": false,
-              "minutes": 70
+              "minutes": 90
             },
             {
               "element_id": 368,
@@ -36109,11 +36109,11 @@
               "web_name": "Szoboszlai",
               "team": "Liverpool",
               "position": "MID",
-              "points": 2,
+              "points": 7,
               "in_dreamteam": false,
               "is_captain": false,
               "is_vice_captain": false,
-              "minutes": 70
+              "minutes": 90
             },
             {
               "element_id": 167,
@@ -36121,11 +36121,11 @@
               "web_name": "Delap",
               "team": "Nott'm Forest",
               "position": "FWD",
-              "points": 1,
+              "points": -1,
               "in_dreamteam": false,
               "is_captain": false,
               "is_vice_captain": false,
-              "minutes": 66
+              "minutes": 73
             },
             {
               "element_id": 26,
@@ -36133,11 +36133,11 @@
               "web_name": "Havertz",
               "team": "Arsenal",
               "position": "FWD",
-              "points": 0,
+              "points": 1,
               "in_dreamteam": false,
               "is_captain": false,
               "is_vice_captain": false,
-              "minutes": 0
+              "minutes": 14
             }
           ],
           "bench": [
@@ -36187,10 +36187,10 @@
               "in_dreamteam": false,
               "is_captain": false,
               "is_vice_captain": false,
-              "minutes": 69
+              "minutes": 80
             }
           ],
-          "gw_points": 19.0,
+          "gw_points": 24.0,
           "live_points": 0,
           "bench_points": 5.0,
           "dreamteam_starters": 1
@@ -36204,11 +36204,11 @@
               "web_name": "A.Becker",
               "team": "Liverpool",
               "position": "GKP",
-              "points": 2,
+              "points": 3,
               "in_dreamteam": false,
               "is_captain": false,
               "is_vice_captain": false,
-              "minutes": 70
+              "minutes": 90
             },
             {
               "element_id": 499,
@@ -36256,7 +36256,7 @@
               "in_dreamteam": false,
               "is_captain": false,
               "is_vice_captain": false,
-              "minutes": 68
+              "minutes": 90
             },
             {
               "element_id": 68,
@@ -36292,7 +36292,7 @@
               "in_dreamteam": false,
               "is_captain": false,
               "is_vice_captain": false,
-              "minutes": 3
+              "minutes": 23
             },
             {
               "element_id": 367,
@@ -36312,11 +36312,11 @@
               "web_name": "Emersonn",
               "team": "Ipswich Town",
               "position": "FWD",
-              "points": 0,
+              "points": 1,
               "in_dreamteam": false,
               "is_captain": false,
               "is_vice_captain": false,
-              "minutes": 0
+              "minutes": 17
             },
             {
               "element_id": 346,
@@ -36381,7 +36381,7 @@
               "minutes": 0
             }
           ],
-          "gw_points": 24,
+          "gw_points": 26,
           "live_points": 14,
           "bench_points": 0,
           "dreamteam_starters": 1
@@ -36389,7 +36389,7 @@
       }
     }
   },
-  "last_updated": "2027-01-02T16:28:42.417939+00:00",
+  "last_updated": "2027-01-02T17:23:32.794877+00:00",
   "entry_names": {
     "87664": "No Weimann No Cry",
     "87744": "Kamararama FC",
@@ -39242,8 +39242,8 @@
         "fpl_player_id": 542
       },
       "19": {
-        "points": 2,
-        "minutes": 65,
+        "points": 4,
+        "minutes": 90,
         "opponent": "Hull City",
         "was_home": true,
         "fpl_player_id": 542
@@ -39378,7 +39378,7 @@
       },
       "19": {
         "points": 1,
-        "minutes": 4,
+        "minutes": 26,
         "opponent": "Ipswich Town",
         "was_home": true,
         "fpl_player_id": 12
@@ -39648,7 +39648,7 @@
       },
       "19": {
         "points": 3,
-        "minutes": 67,
+        "minutes": 75,
         "opponent": "Ipswich Town",
         "was_home": true,
         "fpl_player_id": 14
@@ -40052,8 +40052,8 @@
         "fpl_player_id": 250
       },
       "19": {
-        "points": 7,
-        "minutes": 66,
+        "points": 2,
+        "minutes": 90,
         "opponent": "Nott'm Forest",
         "was_home": false,
         "fpl_player_id": 250
@@ -40593,7 +40593,7 @@
       },
       "19": {
         "points": 9,
-        "minutes": 69,
+        "minutes": 90,
         "opponent": "Ipswich Town",
         "was_home": true,
         "fpl_player_id": 1
@@ -41673,7 +41673,7 @@
       },
       "19": {
         "points": 2,
-        "minutes": 67,
+        "minutes": 80,
         "opponent": "Brentford",
         "was_home": false,
         "fpl_player_id": 222
@@ -41943,7 +41943,7 @@
       },
       "19": {
         "points": 2,
-        "minutes": 66,
+        "minutes": 70,
         "opponent": "Fulham",
         "was_home": true,
         "fpl_player_id": 491
@@ -43022,8 +43022,8 @@
         "fpl_player_id": 469
       },
       "19": {
-        "points": 6,
-        "minutes": 66,
+        "points": 17,
+        "minutes": 90,
         "opponent": "Fulham",
         "was_home": true,
         "fpl_player_id": 469
@@ -43158,7 +43158,7 @@
       },
       "19": {
         "points": 0,
-        "minutes": 0,
+        "minutes": 14,
         "opponent": "Hull City",
         "was_home": true,
         "fpl_player_id": 532
@@ -43427,8 +43427,8 @@
         "fpl_player_id": 366
       },
       "19": {
-        "points": 6,
-        "minutes": 70,
+        "points": 5,
+        "minutes": 90,
         "opponent": "Coventry City",
         "was_home": true,
         "fpl_player_id": 366
@@ -43697,8 +43697,8 @@
         "fpl_player_id": 106
       },
       "19": {
-        "points": 12,
-        "minutes": 69,
+        "points": 16,
+        "minutes": 90,
         "opponent": "Crystal Palace",
         "was_home": true,
         "fpl_player_id": 106
@@ -44238,7 +44238,7 @@
       },
       "19": {
         "points": 1,
-        "minutes": 2,
+        "minutes": 23,
         "opponent": "Coventry City",
         "was_home": true,
         "fpl_player_id": 377
@@ -45993,7 +45993,7 @@
       },
       "19": {
         "points": 2,
-        "minutes": 65,
+        "minutes": 90,
         "opponent": "Hull City",
         "was_home": true,
         "fpl_player_id": 529
@@ -46398,7 +46398,7 @@
       },
       "19": {
         "points": 1,
-        "minutes": 68,
+        "minutes": 75,
         "opponent": "Brentford",
         "was_home": false,
         "fpl_player_id": 204
@@ -46532,8 +46532,8 @@
         "fpl_player_id": 82
       },
       "19": {
-        "points": 2,
-        "minutes": 67,
+        "points": 1,
+        "minutes": 90,
         "opponent": "Crystal Palace",
         "was_home": true,
         "fpl_player_id": 82
@@ -46668,7 +46668,7 @@
       },
       "19": {
         "points": 6,
-        "minutes": 68,
+        "minutes": 90,
         "opponent": "Ipswich Town",
         "was_home": true,
         "fpl_player_id": 8
@@ -47073,7 +47073,7 @@
       },
       "19": {
         "points": 2,
-        "minutes": 66,
+        "minutes": 87,
         "opponent": "Fulham",
         "was_home": true,
         "fpl_player_id": 480
@@ -47478,7 +47478,7 @@
       },
       "19": {
         "points": 2,
-        "minutes": 68,
+        "minutes": 90,
         "opponent": "Coventry City",
         "was_home": true,
         "fpl_player_id": 369
@@ -47612,8 +47612,8 @@
         "fpl_player_id": 569
       },
       "19": {
-        "points": 0,
-        "minutes": 0,
+        "points": 1,
+        "minutes": 14,
         "opponent": "Nott'm Forest",
         "was_home": false,
         "fpl_player_id": 569
@@ -48017,8 +48017,8 @@
         "fpl_player_id": 198
       },
       "19": {
-        "points": 2,
-        "minutes": 67,
+        "points": 0,
+        "minutes": 90,
         "opponent": "Brentford",
         "was_home": false,
         "fpl_player_id": 198
@@ -48693,7 +48693,7 @@
       },
       "19": {
         "points": 6,
-        "minutes": 69,
+        "minutes": 90,
         "opponent": "Ipswich Town",
         "was_home": true,
         "fpl_player_id": 4
@@ -49233,7 +49233,7 @@
       },
       "19": {
         "points": 1,
-        "minutes": 4,
+        "minutes": 26,
         "opponent": "Ipswich Town",
         "was_home": true,
         "fpl_player_id": 13
@@ -50448,7 +50448,7 @@
       },
       "19": {
         "points": 2,
-        "minutes": 65,
+        "minutes": 75,
         "opponent": "Hull City",
         "was_home": true,
         "fpl_player_id": 533
@@ -50583,7 +50583,7 @@
       },
       "19": {
         "points": 6,
-        "minutes": 66,
+        "minutes": 90,
         "opponent": "Fulham",
         "was_home": true,
         "fpl_player_id": 467
@@ -50852,8 +50852,8 @@
         "fpl_player_id": 202
       },
       "19": {
-        "points": 1,
-        "minutes": 69,
+        "points": 2,
+        "minutes": 90,
         "opponent": "Brentford",
         "was_home": false,
         "fpl_player_id": 202
@@ -51392,8 +51392,8 @@
         "fpl_player_id": 15
       },
       "19": {
-        "points": 11,
-        "minutes": 69,
+        "points": 16,
+        "minutes": 87,
         "opponent": "Ipswich Town",
         "was_home": true,
         "fpl_player_id": 15
@@ -51663,7 +51663,7 @@
       },
       "19": {
         "points": 5,
-        "minutes": 67,
+        "minutes": 90,
         "opponent": "Brentford",
         "was_home": false,
         "fpl_player_id": 210
@@ -52067,8 +52067,8 @@
         "fpl_player_id": 110
       },
       "19": {
-        "points": 10,
-        "minutes": 69,
+        "points": 3,
+        "minutes": 90,
         "opponent": "Liverpool",
         "was_home": false,
         "fpl_player_id": 110
@@ -53283,7 +53283,7 @@
       },
       "19": {
         "points": 1,
-        "minutes": 13,
+        "minutes": 34,
         "opponent": "Crystal Palace",
         "was_home": true,
         "fpl_player_id": 94
@@ -54228,7 +54228,7 @@
       },
       "19": {
         "points": 2,
-        "minutes": 67,
+        "minutes": 75,
         "opponent": "Ipswich Town",
         "was_home": true,
         "fpl_player_id": 25
@@ -54767,8 +54767,8 @@
         "fpl_player_id": 472
       },
       "19": {
-        "points": 6,
-        "minutes": 66,
+        "points": 8,
+        "minutes": 90,
         "opponent": "Fulham",
         "was_home": true,
         "fpl_player_id": 472
@@ -55037,8 +55037,8 @@
         "fpl_player_id": 368
       },
       "19": {
-        "points": 2,
-        "minutes": 70,
+        "points": 7,
+        "minutes": 90,
         "opponent": "Coventry City",
         "was_home": true,
         "fpl_player_id": 368
@@ -55172,8 +55172,8 @@
         "fpl_player_id": 452
       },
       "19": {
-        "points": 0,
-        "minutes": 0,
+        "points": 1,
+        "minutes": 2,
         "opponent": "Ipswich Town",
         "was_home": true,
         "fpl_player_id": 452
@@ -55712,8 +55712,8 @@
         "fpl_player_id": 26
       },
       "19": {
-        "points": 0,
-        "minutes": 0,
+        "points": 1,
+        "minutes": 14,
         "opponent": "Ipswich Town",
         "was_home": true,
         "fpl_player_id": 26
@@ -56387,8 +56387,8 @@
         "fpl_player_id": 350
       },
       "19": {
-        "points": 2,
-        "minutes": 70,
+        "points": 3,
+        "minutes": 90,
         "opponent": "Coventry City",
         "was_home": true,
         "fpl_player_id": 350
@@ -56658,7 +56658,7 @@
       },
       "19": {
         "points": 7,
-        "minutes": 69,
+        "minutes": 90,
         "opponent": "Ipswich Town",
         "was_home": true,
         "fpl_player_id": 10
@@ -56793,7 +56793,7 @@
       },
       "19": {
         "points": 6,
-        "minutes": 68,
+        "minutes": 90,
         "opponent": "Ipswich Town",
         "was_home": true,
         "fpl_player_id": 31
@@ -57468,7 +57468,7 @@
       },
       "19": {
         "points": 2,
-        "minutes": 66,
+        "minutes": 90,
         "opponent": "Nott'm Forest",
         "was_home": false,
         "fpl_player_id": 271
@@ -58817,8 +58817,8 @@
         "fpl_player_id": 87
       },
       "19": {
-        "points": 1,
-        "minutes": 69,
+        "points": 0,
+        "minutes": 90,
         "opponent": "Crystal Palace",
         "was_home": true,
         "fpl_player_id": 87
@@ -59762,8 +59762,8 @@
         "fpl_player_id": 167
       },
       "19": {
-        "points": 1,
-        "minutes": 66,
+        "points": -1,
+        "minutes": 73,
         "opponent": "Fulham",
         "was_home": true,
         "fpl_player_id": 167
@@ -60289,7 +60289,7 @@
       },
       "19": {
         "points": 6,
-        "minutes": 67,
+        "minutes": 90,
         "opponent": "Sunderland",
         "was_home": false,
         "fpl_player_id": 277
@@ -60559,7 +60559,7 @@
       },
       "19": {
         "points": 2,
-        "minutes": 70,
+        "minutes": 83,
         "opponent": "Coventry City",
         "was_home": true,
         "fpl_player_id": 362
@@ -60829,7 +60829,7 @@
       },
       "19": {
         "points": 4,
-        "minutes": 67,
+        "minutes": 90,
         "opponent": "Sunderland",
         "was_home": false,
         "fpl_player_id": 290
@@ -61099,7 +61099,7 @@
       },
       "19": {
         "points": 5,
-        "minutes": 69,
+        "minutes": 90,
         "opponent": "Crystal Palace",
         "was_home": true,
         "fpl_player_id": 86
@@ -61368,8 +61368,8 @@
         "fpl_player_id": 316
       },
       "19": {
-        "points": 0,
-        "minutes": 0,
+        "points": 1,
+        "minutes": 17,
         "opponent": "Arsenal",
         "was_home": false,
         "fpl_player_id": 316
@@ -61773,8 +61773,8 @@
         "fpl_player_id": 224
       },
       "19": {
-        "points": 0,
-        "minutes": 0,
+        "points": 1,
+        "minutes": 9,
         "opponent": "Brentford",
         "was_home": false,
         "fpl_player_id": 224
@@ -61909,7 +61909,7 @@
       },
       "19": {
         "points": 0,
-        "minutes": 22,
+        "minutes": 45,
         "opponent": "Brentford",
         "was_home": false,
         "fpl_player_id": 588
@@ -62043,8 +62043,8 @@
         "fpl_player_id": 98
       },
       "19": {
-        "points": 7,
-        "minutes": 69,
+        "points": 6,
+        "minutes": 90,
         "opponent": "Crystal Palace",
         "was_home": true,
         "fpl_player_id": 98
@@ -62178,8 +62178,8 @@
         "fpl_player_id": 173
       },
       "19": {
-        "points": 4,
-        "minutes": 70,
+        "points": 3,
+        "minutes": 90,
         "opponent": "Liverpool",
         "was_home": false,
         "fpl_player_id": 173
@@ -62449,7 +62449,7 @@
       },
       "19": {
         "points": 2,
-        "minutes": 65,
+        "minutes": 90,
         "opponent": "Hull City",
         "was_home": true,
         "fpl_player_id": 553
@@ -63123,8 +63123,8 @@
         "fpl_player_id": 286
       },
       "19": {
-        "points": 0,
-        "minutes": 0,
+        "points": 1,
+        "minutes": 19,
         "opponent": "Sunderland",
         "was_home": false,
         "fpl_player_id": 286
@@ -63528,8 +63528,8 @@
         "fpl_player_id": 579
       },
       "19": {
-        "points": 2,
-        "minutes": 70,
+        "points": 3,
+        "minutes": 90,
         "opponent": "Coventry City",
         "was_home": true,
         "fpl_player_id": 579
@@ -63663,8 +63663,8 @@
         "fpl_player_id": 557
       },
       "19": {
-        "points": 0,
-        "minutes": 0,
+        "points": 1,
+        "minutes": 14,
         "opponent": "Ipswich Town",
         "was_home": true,
         "fpl_player_id": 557
@@ -63933,8 +63933,8 @@
         "fpl_player_id": 575
       },
       "19": {
-        "points": 3,
-        "minutes": 68,
+        "points": 4,
+        "minutes": 90,
         "opponent": "Liverpool",
         "was_home": false,
         "fpl_player_id": 575
@@ -64069,7 +64069,7 @@
       },
       "19": {
         "points": 9,
-        "minutes": 65,
+        "minutes": 90,
         "opponent": "Sunderland",
         "was_home": false,
         "fpl_player_id": 572
@@ -64203,8 +64203,8 @@
         "fpl_player_id": 565
       },
       "19": {
-        "points": 1,
-        "minutes": 11,
+        "points": 0,
+        "minutes": 34,
         "opponent": "Crystal Palace",
         "was_home": true,
         "fpl_player_id": 565
@@ -64595,7 +64595,7 @@
       },
       "19": {
         "points": 2,
-        "minutes": 70,
+        "minutes": 90,
         "opponent": "Coventry City",
         "was_home": true,
         "fpl_player_id": 627
@@ -64716,7 +64716,7 @@
       },
       "19": {
         "points": 2,
-        "minutes": 67,
+        "minutes": 72,
         "opponent": "Arsenal",
         "was_home": false,
         "fpl_player_id": 640
@@ -65092,8 +65092,8 @@
         "fpl_player_id": 257
       },
       "19": {
-        "points": 5,
-        "minutes": 66,
+        "points": 1,
+        "minutes": 90,
         "opponent": "Nott'm Forest",
         "was_home": false,
         "fpl_player_id": 257
@@ -65363,7 +65363,7 @@
       },
       "19": {
         "points": 3,
-        "minutes": 68,
+        "minutes": 90,
         "opponent": "Ipswich Town",
         "was_home": true,
         "fpl_player_id": 17
@@ -65902,8 +65902,8 @@
         "fpl_player_id": 258
       },
       "19": {
-        "points": 6,
-        "minutes": 66,
+        "points": 2,
+        "minutes": 80,
         "opponent": "Nott'm Forest",
         "was_home": false,
         "fpl_player_id": 258
@@ -66173,7 +66173,7 @@
       },
       "19": {
         "points": 2,
-        "minutes": 68,
+        "minutes": 87,
         "opponent": "Arsenal",
         "was_home": false,
         "fpl_player_id": 591
@@ -66308,7 +66308,7 @@
       },
       "19": {
         "points": 2,
-        "minutes": 69,
+        "minutes": 90,
         "opponent": "Liverpool",
         "was_home": false,
         "fpl_player_id": 194
@@ -66577,8 +66577,8 @@
         "fpl_player_id": 254
       },
       "19": {
-        "points": 7,
-        "minutes": 66,
+        "points": 2,
+        "minutes": 80,
         "opponent": "Nott'm Forest",
         "was_home": false,
         "fpl_player_id": 254
@@ -67252,8 +67252,8 @@
         "fpl_player_id": 305
       },
       "19": {
-        "points": 2,
-        "minutes": 68,
+        "points": 1,
+        "minutes": 90,
         "opponent": "Arsenal",
         "was_home": false,
         "fpl_player_id": 305
@@ -67793,7 +67793,7 @@
       },
       "19": {
         "points": 2,
-        "minutes": 70,
+        "minutes": 79,
         "opponent": "Liverpool",
         "was_home": false,
         "fpl_player_id": 183
@@ -68602,8 +68602,8 @@
         "fpl_player_id": 261
       },
       "19": {
-        "points": 3,
-        "minutes": 66,
+        "points": 2,
+        "minutes": 75,
         "opponent": "Nott'm Forest",
         "was_home": false,
         "fpl_player_id": 261
@@ -69412,8 +69412,8 @@
         "fpl_player_id": 211
       },
       "19": {
-        "points": 8,
-        "minutes": 68,
+        "points": 12,
+        "minutes": 90,
         "opponent": "Brentford",
         "was_home": false,
         "fpl_player_id": 211
@@ -69817,8 +69817,8 @@
         "fpl_player_id": 105
       },
       "19": {
-        "points": 7,
-        "minutes": 69,
+        "points": 10,
+        "minutes": 83,
         "opponent": "Crystal Palace",
         "was_home": true,
         "fpl_player_id": 105
@@ -70357,8 +70357,8 @@
         "fpl_player_id": 372
       },
       "19": {
-        "points": 1,
-        "minutes": 69,
+        "points": 8,
+        "minutes": 90,
         "opponent": "Coventry City",
         "was_home": true,
         "fpl_player_id": 372
@@ -70493,7 +70493,7 @@
       },
       "19": {
         "points": 17,
-        "minutes": 67,
+        "minutes": 90,
         "opponent": "Sunderland",
         "was_home": false,
         "fpl_player_id": 279
@@ -70627,8 +70627,8 @@
         "fpl_player_id": 153
       },
       "19": {
-        "points": 0,
-        "minutes": 67,
+        "points": 7,
+        "minutes": 90,
         "opponent": "Brentford",
         "was_home": false,
         "fpl_player_id": 153
@@ -71032,8 +71032,8 @@
         "fpl_player_id": 85
       },
       "19": {
-        "points": 1,
-        "minutes": 69,
+        "points": 0,
+        "minutes": 90,
         "opponent": "Crystal Palace",
         "was_home": true,
         "fpl_player_id": 85
@@ -71842,8 +71842,8 @@
         "fpl_player_id": 581
       },
       "19": {
-        "points": 6,
-        "minutes": 70,
+        "points": 9,
+        "minutes": 90,
         "opponent": "Fulham",
         "was_home": true,
         "fpl_player_id": 581
@@ -71978,7 +71978,7 @@
       },
       "19": {
         "points": 2,
-        "minutes": 67,
+        "minutes": 78,
         "opponent": "Crystal Palace",
         "was_home": true,
         "fpl_player_id": 96
@@ -72113,7 +72113,7 @@
       },
       "19": {
         "points": 2,
-        "minutes": 65,
+        "minutes": 90,
         "opponent": "Hull City",
         "was_home": true,
         "fpl_player_id": 534
@@ -72638,8 +72638,8 @@
         "fpl_player_id": 647
       },
       "19": {
-        "points": 11,
-        "minutes": 69,
+        "points": 10,
+        "minutes": 80,
         "opponent": "Brentford",
         "was_home": false,
         "fpl_player_id": 647
@@ -72759,8 +72759,8 @@
         "fpl_player_id": 632
       },
       "19": {
-        "points": 0,
-        "minutes": 0,
+        "points": 1,
+        "minutes": 2,
         "opponent": "Sunderland",
         "was_home": false,
         "fpl_player_id": 632
@@ -72894,8 +72894,8 @@
         "fpl_player_id": 539
       },
       "19": {
-        "points": 2,
-        "minutes": 65,
+        "points": 1,
+        "minutes": 90,
         "opponent": "Hull City",
         "was_home": true,
         "fpl_player_id": 539
@@ -74021,1359 +74021,6 @@
     }
   },
   "fpl_availability_snapshots": {
-    "2026-11-15T17:25:16+00:00": {
-      "12": {
-        "status": "i",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Thigh injury - Unknown return date",
-        "news_updated": "2026-10-21T20:30:09.540957Z"
-      },
-      "18": {
-        "status": "u",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Has joined Al Hilal permanently",
-        "news_updated": "2026-09-04T12:34:46.738449Z"
-      },
-      "20": {
-        "status": "s",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Suspended until 29 Nov",
-        "news_updated": "2026-10-27T22:30:09.534466Z"
-      },
-      "22": {
-        "status": "u",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Has joined Borussia Dortmund on loan for the rest of the season",
-        "news_updated": "2026-09-02T16:01:07.058827Z"
-      },
-      "23": {
-        "status": "u",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Has joined Hamburger SV permanently",
-        "news_updated": "2026-09-02T16:00:28.446370Z"
-      },
-      "24": {
-        "status": "u",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "has departed the club as a free agent.",
-        "news_updated": "2026-08-29T00:33:08.556767Z"
-      },
-      "27": {
-        "status": "u",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Has joined FC Barcelona permanently",
-        "news_updated": "2026-09-02T16:00:28.475184Z"
-      },
-      "28": {
-        "status": "d",
-        "chance_next": 75,
-        "chance_this": 75,
-        "news": "Head injury - 75% chance of playing",
-        "news_updated": "2026-10-17T13:30:08.724000Z"
-      },
-      "30": {
-        "status": "u",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Has joined Paris Saint-Germain permanently",
-        "news_updated": "2026-08-10T14:03:30.089007Z"
-      },
-      "32": {
-        "status": "d",
-        "chance_next": 75,
-        "chance_this": 0,
-        "news": "Concussion - 75% chance of playing",
-        "news_updated": "2026-11-15T10:30:05.648897Z"
-      },
-      "38": {
-        "status": "u",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Has joined Getafe on loan for the rest of the season",
-        "news_updated": "2026-10-21T13:24:48.628998Z"
-      },
-      "39": {
-        "status": "u",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Has joined Rangers on loan for the rest of the season",
-        "news_updated": "2026-08-19T13:56:46.385411Z"
-      },
-      "44": {
-        "status": "u",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Has joined Olympiakos permanently",
-        "news_updated": "2026-09-04T12:35:14.472260Z"
-      },
-      "48": {
-        "status": "i",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Knee injury - Unknown return date",
-        "news_updated": "2026-07-23T12:01:23.352497Z"
-      },
-      "49": {
-        "status": "u",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Has joined Bolton Wanderers on loan for the rest of the season",
-        "news_updated": "2026-08-17T13:52:28.532616Z"
-      },
-      "53": {
-        "status": "d",
-        "chance_next": 75,
-        "chance_this": 100,
-        "news": "Calf injury - 75% chance of playing",
-        "news_updated": "2026-11-12T13:00:05.872260Z"
-      },
-      "55": {
-        "status": "u",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Has joined Al Hilal permanently",
-        "news_updated": "2026-09-01T13:15:16.698799Z"
-      },
-      "59": {
-        "status": "u",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Has joined MK Dons permanently",
-        "news_updated": "2026-08-27T14:53:48.692835Z"
-      },
-      "63": {
-        "status": "i",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Thigh injury - Expected back 31 Oct",
-        "news_updated": "2026-08-06T10:00:10.456051Z"
-      },
-      "65": {
-        "status": "i",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Thigh injury - Unknown return date",
-        "news_updated": "2026-08-09T08:00:05.645826Z"
-      },
-      "76": {
-        "status": "i",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Hamstring injury - Unknown return date",
-        "news_updated": "2026-10-23T11:30:09.133819Z"
-      },
-      "80": {
-        "status": "u",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Has joined Getafe permanently",
-        "news_updated": "2026-08-14T14:14:21.881112Z"
-      },
-      "89": {
-        "status": "i",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Hip injury - Unknown return date",
-        "news_updated": "2026-10-27T16:30:09.444144Z"
-      },
-      "99": {
-        "status": "i",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Knee injury - Unknown return date",
-        "news_updated": "2026-07-23T12:01:23.384798Z"
-      },
-      "100": {
-        "status": "i",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Knock - Expected back 23 Nov",
-        "news_updated": "2026-10-30T14:30:09.456391Z"
-      },
-      "103": {
-        "status": "d",
-        "chance_next": 25,
-        "chance_this": 25,
-        "news": "Hamstring injury - 25% chance of playing",
-        "news_updated": "2026-09-04T13:30:08.371955Z"
-      },
-      "104": {
-        "status": "d",
-        "chance_next": 50,
-        "chance_this": 50,
-        "news": "Groin injury - 50% chance of playing",
-        "news_updated": "2026-11-05T09:00:09.236330Z"
-      },
-      "106": {
-        "status": "s",
-        "chance_next": 0,
-        "chance_this": null,
-        "news": "Suspended until 5 Dec",
-        "news_updated": "2026-11-08T14:30:09.097484Z"
-      },
-      "107": {
-        "status": "i",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Unspecified injury - Unknown return date",
-        "news_updated": "2026-09-14T14:00:09.985723Z"
-      },
-      "118": {
-        "status": "u",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Has joined Burnley permanently",
-        "news_updated": "2026-09-02T15:38:15.529699Z"
-      },
-      "121": {
-        "status": "i",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Hamstring injury - Expected back 22 Nov",
-        "news_updated": "2026-07-24T18:30:10.661894Z"
-      },
-      "128": {
-        "status": "u",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Has joined Elche on loan for the rest of the season",
-        "news_updated": "2026-08-10T14:03:07.561436Z"
-      },
-      "131": {
-        "status": "i",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Hamstring injury - Unknown return date",
-        "news_updated": "2026-11-03T22:00:07.995956Z"
-      },
-      "132": {
-        "status": "u",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Has joined Leicester City on loan for the rest of the season",
-        "news_updated": "2026-08-17T13:53:19.019938Z"
-      },
-      "133": {
-        "status": "u",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Has joined Leicester City on loan for the rest of the season",
-        "news_updated": "2026-08-03T14:05:44.459483Z"
-      },
-      "135": {
-        "status": "i",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Unspecified injury - Expected back 22 Nov",
-        "news_updated": "2026-09-10T13:00:08.617941Z"
-      },
-      "137": {
-        "status": "i",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Knee injury - Unknown return date",
-        "news_updated": "2026-07-23T12:01:23.432796Z"
-      },
-      "139": {
-        "status": "i",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Ankle injury - Unknown return date",
-        "news_updated": "2026-07-23T12:01:23.448357Z"
-      },
-      "140": {
-        "status": "u",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Has joined Como on loan for the rest of the season",
-        "news_updated": "2026-09-02T16:20:41.841936Z"
-      },
-      "141": {
-        "status": "u",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Has joined RC Strasbourg on loan for the rest of the season",
-        "news_updated": "2026-08-12T14:07:02.607115Z"
-      },
-      "142": {
-        "status": "i",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Knee injury - Unknown return date",
-        "news_updated": "2026-10-10T13:30:08.699019Z"
-      },
-      "143": {
-        "status": "u",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Has joined Como permanently",
-        "news_updated": "2026-08-10T14:03:50.769483Z"
-      },
-      "146": {
-        "status": "u",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Has joined Napoli on loan for the rest of the season",
-        "news_updated": "2026-08-25T14:03:47.079414Z"
-      },
-      "148": {
-        "status": "i",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Unspecified injury - Unknown return date",
-        "news_updated": "2026-10-29T22:00:09.909621Z"
-      },
-      "150": {
-        "status": "u",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Has joined Real Sociedad on loan for the rest of the season",
-        "news_updated": "2026-08-29T00:34:23.077418Z"
-      },
-      "151": {
-        "status": "d",
-        "chance_next": 75,
-        "chance_this": null,
-        "news": "Unspecified injury - 75% chance of playing",
-        "news_updated": "2026-11-08T15:00:09.230933Z"
-      },
-      "158": {
-        "status": "i",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Ankle injury - Unknown return date",
-        "news_updated": "2026-09-26T05:30:09.245832Z"
-      },
-      "163": {
-        "status": "u",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Has joined RC Strasbourg on loan for the rest of the season",
-        "news_updated": "2026-09-02T16:20:41.865225Z"
-      },
-      "165": {
-        "status": "i",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Thigh injury - Unknown return date",
-        "news_updated": "2026-10-24T16:30:09.687729Z"
-      },
-      "168": {
-        "status": "u",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Has joined RB Leipzig permanently",
-        "news_updated": "2026-09-01T13:24:48.857362Z"
-      },
-      "171": {
-        "status": "u",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "not included in squad.",
-        "news_updated": "2026-09-02T15:44:14.839336Z"
-      },
-      "173": {
-        "status": "d",
-        "chance_next": 50,
-        "chance_this": 50,
-        "news": "Calf injury - 50% chance of playing",
-        "news_updated": "2026-10-24T17:00:09.115906Z"
-      },
-      "174": {
-        "status": "u",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Has joined Sheffield United on loan for the rest of the season",
-        "news_updated": "2026-09-02T16:21:03.612394Z"
-      },
-      "180": {
-        "status": "i",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Knee injury - Unknown return date",
-        "news_updated": "2026-08-27T14:56:28.718566Z"
-      },
-      "181": {
-        "status": "u",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Has joined Academico de Viseu on loan for the rest of the season",
-        "news_updated": "2026-08-29T00:35:59.980316Z"
-      },
-      "182": {
-        "status": "i",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Calf injury - Unknown return date",
-        "news_updated": "2026-09-17T07:30:09.329041Z"
-      },
-      "187": {
-        "status": "i",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Ankle injury - Unknown return date",
-        "news_updated": "2026-09-10T18:30:08.877110Z"
-      },
-      "191": {
-        "status": "u",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Has joined Burton Albion on loan for the rest of the season",
-        "news_updated": "2026-09-02T15:44:14.868001Z"
-      },
-      "192": {
-        "status": "u",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Has joined Oxford United on loan for the rest of the season",
-        "news_updated": "2026-08-29T00:35:59.998520Z"
-      },
-      "193": {
-        "status": "i",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Thigh injury - Unknown return date",
-        "news_updated": "2026-08-14T22:00:07.214508Z"
-      },
-      "196": {
-        "status": "u",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Has joined Shabab Al-Ahli Dubai permanently",
-        "news_updated": "2026-08-17T13:53:55.791223Z"
-      },
-      "197": {
-        "status": "u",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Has joined KVC Westerlo on loan for the rest of the season",
-        "news_updated": "2026-07-28T12:58:50.001768Z"
-      },
-      "200": {
-        "status": "i",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Hamstring injury - Unknown return date",
-        "news_updated": "2026-10-28T23:00:10.088612Z"
-      },
-      "205": {
-        "status": "u",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Has joined FC Cologne on loan for the rest of the season",
-        "news_updated": "2026-09-02T16:03:25.710518Z"
-      },
-      "206": {
-        "status": "i",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Knee injury - Unknown return date",
-        "news_updated": "2026-08-22T18:00:07.352049Z"
-      },
-      "208": {
-        "status": "i",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Groin injury - Expected back 21 Nov",
-        "news_updated": "2026-10-27T10:30:09.385934Z"
-      },
-      "215": {
-        "status": "u",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Has joined Stoke City permanently",
-        "news_updated": "2026-09-02T15:41:07.346849Z"
-      },
-      "216": {
-        "status": "u",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Has joined Millwall on loan for the rest of the season",
-        "news_updated": "2026-09-02T15:41:07.376544Z"
-      },
-      "217": {
-        "status": "u",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Has joined Alverca on loan for the rest of the season",
-        "news_updated": "2026-09-11T14:42:19.322912Z"
-      },
-      "219": {
-        "status": "u",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "has joined  Kasimpasa on loan for the rest of the seaon.",
-        "news_updated": "2026-09-10T09:12:47.224598Z"
-      },
-      "220": {
-        "status": "u",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Has joined Bristol City on loan for the rest of the season",
-        "news_updated": "2026-08-12T14:08:46.501813Z"
-      },
-      "222": {
-        "status": "d",
-        "chance_next": 75,
-        "chance_this": 100,
-        "news": "Ankle injury - 75% chance of playing",
-        "news_updated": "2026-11-11T13:00:09.556609Z"
-      },
-      "223": {
-        "status": "s",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Suspended until 2 Dec",
-        "news_updated": "2026-10-31T18:00:09.547671Z"
-      },
-      "225": {
-        "status": "u",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "has returned to Getafe CF",
-        "news_updated": "2026-07-23T12:18:56.275922Z"
-      },
-      "234": {
-        "status": "u",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Has joined Torino permanently",
-        "news_updated": "2026-09-02T16:05:23.326971Z"
-      },
-      "235": {
-        "status": "u",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Has joined Malaga on loan for the rest of the season",
-        "news_updated": "2026-09-01T13:23:16.934847Z"
-      },
-      "248": {
-        "status": "u",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Has joined Fiorentina permanently",
-        "news_updated": "2026-09-02T16:05:23.357221Z"
-      },
-      "252": {
-        "status": "u",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Has joined York City on loan for the rest of the season",
-        "news_updated": "2026-09-01T13:25:11.231240Z"
-      },
-      "266": {
-        "status": "i",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Knee injury - Expected back 21 Nov",
-        "news_updated": "2026-11-06T10:30:09.529201Z"
-      },
-      "275": {
-        "status": "u",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Has joined Grimsby Town on loan for the rest of the season",
-        "news_updated": "2026-07-29T13:00:27.959925Z"
-      },
-      "276": {
-        "status": "u",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Has joined Colchester United on loan for the rest of the season",
-        "news_updated": "2026-08-17T13:50:27.125537Z"
-      },
-      "278": {
-        "status": "i",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Groin injury - Unknown return date",
-        "news_updated": "2026-08-02T09:00:11.030017Z"
-      },
-      "281": {
-        "status": "u",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Has joined Genoa permanently",
-        "news_updated": "2026-09-02T16:09:06.479140Z"
-      },
-      "283": {
-        "status": "u",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Has joined Newport County on loan until January",
-        "news_updated": "2026-08-02T09:00:11.038361Z"
-      },
-      "286": {
-        "status": "d",
-        "chance_next": 75,
-        "chance_this": null,
-        "news": "Hamstring injury - 75% chance of playing",
-        "news_updated": "2026-11-10T19:00:09.431074Z"
-      },
-      "287": {
-        "status": "u",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Has joined Birmingham on loan for the rest of the season",
-        "news_updated": "2026-09-02T15:36:41.038103Z"
-      },
-      "291": {
-        "status": "i",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Knee injury - Unknown return date",
-        "news_updated": "2026-07-23T12:01:23.532635Z"
-      },
-      "293": {
-        "status": "u",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Has joined Portsmouth permanently",
-        "news_updated": "2026-08-12T14:08:23.542043Z"
-      },
-      "296": {
-        "status": "u",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Has joined Omonoia FC permanently",
-        "news_updated": "2026-09-11T14:42:38.120231Z"
-      },
-      "297": {
-        "status": "d",
-        "chance_next": 75,
-        "chance_this": 75,
-        "news": "Thigh injury - 75% chance of playing",
-        "news_updated": "2026-08-04T18:30:11.027155Z"
-      },
-      "298": {
-        "status": "u",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Has joined Konyaspor permanently",
-        "news_updated": "2026-08-17T13:50:27.145733Z"
-      },
-      "299": {
-        "status": "u",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Has joined Sheffield Wednesday on loan for the rest of the season",
-        "news_updated": "2026-08-03T14:05:20.234842Z"
-      },
-      "307": {
-        "status": "u",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Has joined Stoke City on loan for the rest of the season",
-        "news_updated": "2026-09-04T12:36:56.236331Z"
-      },
-      "311": {
-        "status": "u",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Has joined Leicester City permanently",
-        "news_updated": "2026-08-10T14:02:47.597478Z"
-      },
-      "314": {
-        "status": "u",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Has joined Lincoln City on loan until January",
-        "news_updated": "2026-09-02T16:04:17.497385Z"
-      },
-      "317": {
-        "status": "u",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Has joined Stoke City permanently",
-        "news_updated": "2026-08-21T13:06:08.606019Z"
-      },
-      "319": {
-        "status": "u",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Has joined Derby County on loan for the rest of the season",
-        "news_updated": "2026-08-17T13:51:41.713979Z"
-      },
-      "322": {
-        "status": "u",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Has joined Sheffield Wednesday on loan for the rest of the season",
-        "news_updated": "2026-08-27T14:54:10.215357Z"
-      },
-      "326": {
-        "status": "u",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Has joined Torino on loan for the rest of the season",
-        "news_updated": "2026-09-01T13:12:39.210133Z"
-      },
-      "328": {
-        "status": "i",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Hamstring injury - Expected back 8 Nov",
-        "news_updated": "2026-10-16T17:30:09.428175Z"
-      },
-      "331": {
-        "status": "d",
-        "chance_next": 75,
-        "chance_this": 100,
-        "news": "Hamstring injury - 75% chance of playing",
-        "news_updated": "2026-11-08T12:30:09.622622Z"
-      },
-      "333": {
-        "status": "u",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Has joined Hamburg SV on loan for the rest of the season",
-        "news_updated": "2026-08-19T13:56:14.645970Z"
-      },
-      "335": {
-        "status": "d",
-        "chance_next": 50,
-        "chance_this": 50,
-        "news": "Foot injury - 50% chance of playing",
-        "news_updated": "2026-11-05T18:30:07.925529Z"
-      },
-      "341": {
-        "status": "u",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Has joined ACF Fiorentina on loan for the rest of the season",
-        "news_updated": "2026-09-02T16:04:47.189648Z"
-      },
-      "342": {
-        "status": "u",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Has joined New England Revolution permanently",
-        "news_updated": "2026-07-28T12:59:09.492431Z"
-      },
-      "348": {
-        "status": "u",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Has joined West Ham United on loan for the rest of the season",
-        "news_updated": "2026-08-19T13:56:14.666726Z"
-      },
-      "349": {
-        "status": "i",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Knee injury - Unknown return date",
-        "news_updated": "2026-07-29T18:00:10.338170Z"
-      },
-      "353": {
-        "status": "u",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Has joined TSV Hartberg on loan for the rest of the season",
-        "news_updated": "2026-08-18T14:11:18.638344Z"
-      },
-      "354": {
-        "status": "i",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Knee injury - Unknown return date",
-        "news_updated": "2026-07-29T18:00:10.351066Z"
-      },
-      "356": {
-        "status": "d",
-        "chance_next": 75,
-        "chance_this": null,
-        "news": "Unspecified injury - 75% chance of playing",
-        "news_updated": "2026-11-09T18:00:09.325472Z"
-      },
-      "357": {
-        "status": "i",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Hamstring injury - Unknown return date",
-        "news_updated": "2026-10-17T15:30:09.979166Z"
-      },
-      "360": {
-        "status": "i",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Knee injury - Unknown return date",
-        "news_updated": "2026-07-23T12:01:23.565711Z"
-      },
-      "363": {
-        "status": "i",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Knee injury - Unknown return date",
-        "news_updated": "2026-07-23T12:01:23.596909Z"
-      },
-      "365": {
-        "status": "u",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Has joined St Mirren on loan for the rest of the season",
-        "news_updated": "2026-08-26T14:05:26.748768Z"
-      },
-      "371": {
-        "status": "d",
-        "chance_next": 75,
-        "chance_this": 75,
-        "news": "Foot injury - 75% chance of playing",
-        "news_updated": "2026-11-03T17:00:09.626695Z"
-      },
-      "373": {
-        "status": "u",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Has joined Internazionale permanently",
-        "news_updated": "2026-08-16T18:30:07.426408Z"
-      },
-      "376": {
-        "status": "u",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Has joined Celta Vigo permanently",
-        "news_updated": "2026-07-23T12:01:23.628373Z"
-      },
-      "380": {
-        "status": "i",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Achilles injury - Unknown return date",
-        "news_updated": "2026-07-23T12:01:23.643771Z"
-      },
-      "383": {
-        "status": "u",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Has joined Valencia on loan for the rest of the season",
-        "news_updated": "2026-09-02T16:05:49.104326Z"
-      },
-      "388": {
-        "status": "d",
-        "chance_next": 75,
-        "chance_this": null,
-        "news": "Unspecified injury - 75% chance of playing",
-        "news_updated": "2026-11-07T21:30:08.741792Z"
-      },
-      "391": {
-        "status": "d",
-        "chance_next": 75,
-        "chance_this": null,
-        "news": "Unspecified injury - 75% chance of playing",
-        "news_updated": "2026-11-07T21:30:08.752464Z"
-      },
-      "394": {
-        "status": "u",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Has joined Burnley on loan for the rest of the season",
-        "news_updated": "2026-08-18T14:11:56.324656Z"
-      },
-      "397": {
-        "status": "i",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Knee injury - Unknown return date",
-        "news_updated": "2026-10-17T17:30:09.977110Z"
-      },
-      "402": {
-        "status": "u",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Has joined Barcelona permanently",
-        "news_updated": "2026-07-23T12:01:23.675537Z"
-      },
-      "403": {
-        "status": "i",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Muscular injury - Expected back 21 Nov",
-        "news_updated": "2026-10-18T13:00:09.266321Z"
-      },
-      "404": {
-        "status": "u",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Has joined Al Qadsiah permanently",
-        "news_updated": "2026-08-20T14:02:58.154273Z"
-      },
-      "407": {
-        "status": "u",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Has joined Benfica on loan for the rest of the season",
-        "news_updated": "2026-09-03T15:41:24.710479Z"
-      },
-      "408": {
-        "status": "u",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Has joined Sheffield United on loan for the rest of the season",
-        "news_updated": "2026-08-18T14:11:56.348781Z"
-      },
-      "409": {
-        "status": "u",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "has joined West Ham on loan for the rest of the seaon.",
-        "news_updated": "2026-09-03T10:34:10.733520Z"
-      },
-      "410": {
-        "status": "u",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Has joined Swansea City on loan for the rest of the season",
-        "news_updated": "2026-09-02T16:02:01.136760Z"
-      },
-      "413": {
-        "status": "u",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Has joined Celta Vigo on loan for the rest of the season",
-        "news_updated": "2026-08-10T14:02:28.608415Z"
-      },
-      "415": {
-        "status": "d",
-        "chance_next": 75,
-        "chance_this": 75,
-        "news": "Hamstring injury - 75% chance of playing",
-        "news_updated": "2026-11-14T10:00:05.646862Z"
-      },
-      "418": {
-        "status": "d",
-        "chance_next": 75,
-        "chance_this": null,
-        "news": "Back injury - 75% chance of playing",
-        "news_updated": "2026-11-11T01:00:09.173434Z"
-      },
-      "423": {
-        "status": "i",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Unspecified injury - Unknown return date",
-        "news_updated": "2026-10-12T21:30:08.995810Z"
-      },
-      "425": {
-        "status": "u",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Has joined Lausanne-Sport permanently",
-        "news_updated": "2026-08-18T14:12:31.904433Z"
-      },
-      "429": {
-        "status": "i",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Hip injury - Unknown return date",
-        "news_updated": "2026-10-20T20:00:09.925594Z"
-      },
-      "433": {
-        "status": "i",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Knee injury - Unknown return date",
-        "news_updated": "2026-07-23T12:01:23.706702Z"
-      },
-      "436": {
-        "status": "u",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Has joined West Brom permanently",
-        "news_updated": "2026-09-01T13:16:48.584385Z"
-      },
-      "439": {
-        "status": "i",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Shin injury - Unknown return date",
-        "news_updated": "2026-09-20T19:30:08.505755Z"
-      },
-      "441": {
-        "status": "u",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Has joined Willem II on loan for the rest of the season",
-        "news_updated": "2026-09-14T16:12:42.090874Z"
-      },
-      "444": {
-        "status": "i",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Hamstring injury - Unknown return date",
-        "news_updated": "2026-09-10T16:00:09.127466Z"
-      },
-      "451": {
-        "status": "u",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Has joined FC Kaiserslautern on loan for the rest of the season",
-        "news_updated": "2026-08-12T14:05:29.224600Z"
-      },
-      "458": {
-        "status": "i",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Unspecified injury - Unknown return date",
-        "news_updated": "2026-11-05T16:57:40.468946Z"
-      },
-      "463": {
-        "status": "u",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Has joined Juventus on loan for the rest of the season",
-        "news_updated": "2026-09-02T16:07:16.549304Z"
-      },
-      "466": {
-        "status": "u",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Has joined Wolves on loan for the rest of the season",
-        "news_updated": "2026-09-04T12:37:43.515176Z"
-      },
-      "470": {
-        "status": "u",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Has joined West Ham on loan for the rest of the season",
-        "news_updated": "2026-09-02T16:19:54.503286Z"
-      },
-      "475": {
-        "status": "i",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Knee injury - Unknown return date",
-        "news_updated": "2026-07-23T12:01:23.816304Z"
-      },
-      "477": {
-        "status": "u",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Has joined Southampton on loan for the rest of the season",
-        "news_updated": "2026-09-02T16:19:54.536676Z"
-      },
-      "479": {
-        "status": "u",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Has joined Charlton Athletic on loan for the rest of the season",
-        "news_updated": "2026-09-01T13:16:05.383880Z"
-      },
-      "484": {
-        "status": "u",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Has joined AC Milan on loan for the rest of the season",
-        "news_updated": "2026-09-01T13:23:52.340206Z"
-      },
-      "485": {
-        "status": "u",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Has joined Lille on loan for the rest of the season",
-        "news_updated": "2026-08-27T14:53:03.381941Z"
-      },
-      "487": {
-        "status": "i",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Muscular injury - Expected back 30 Dec",
-        "news_updated": "2026-10-24T13:00:08.751863Z"
-      },
-      "494": {
-        "status": "u",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Has joined Juventus on loan for the rest of the season",
-        "news_updated": "2026-08-19T13:55:33.193962Z"
-      },
-      "500": {
-        "status": "u",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Has joined Atletico Madrid permanently",
-        "news_updated": "2026-08-17T13:49:05.465401Z"
-      },
-      "505": {
-        "status": "u",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Has joined Internazionale permanently",
-        "news_updated": "2026-08-18T14:13:08.454214Z"
-      },
-      "507": {
-        "status": "u",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Has joined Middlesbrough permanently",
-        "news_updated": "2026-08-18T14:13:08.474144Z"
-      },
-      "511": {
-        "status": "u",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Has joined FC Porto on loan for the rest of the season",
-        "news_updated": "2026-09-01T13:24:26.858636Z"
-      },
-      "513": {
-        "status": "i",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Knee injury - Unknown return date",
-        "news_updated": "2026-07-23T12:01:23.864304Z"
-      },
-      "514": {
-        "status": "d",
-        "chance_next": 75,
-        "chance_this": null,
-        "news": "Ankle injury - 75% chance of playing",
-        "news_updated": "2026-11-07T18:30:09.104275Z"
-      },
-      "517": {
-        "status": "i",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Knee injury - Unknown return date",
-        "news_updated": "2026-07-23T12:01:23.879434Z"
-      },
-      "518": {
-        "status": "u",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Has joined Juventus on loan for the rest of the season",
-        "news_updated": "2026-09-02T16:02:43.386849Z"
-      },
-      "520": {
-        "status": "i",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Knee injury - Unknown return date",
-        "news_updated": "2026-10-18T13:00:09.356060Z"
-      },
-      "523": {
-        "status": "u",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Has joined FC Köln on loan for the rest of the season",
-        "news_updated": "2026-09-04T12:39:48.098158Z"
-      },
-      "527": {
-        "status": "u",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "not included in squad.",
-        "news_updated": "2026-09-04T12:32:39.183614Z"
-      },
-      "528": {
-        "status": "u",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Has joined Leyton Orient permanently",
-        "news_updated": "2026-09-02T16:02:43.413625Z"
-      },
-      "530": {
-        "status": "u",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Has joined Wrexham permanently",
-        "news_updated": "2026-08-12T14:08:03.064533Z"
-      },
-      "532": {
-        "status": "i",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Hamstring injury - Unknown return date",
-        "news_updated": "2026-09-25T21:30:10.370384Z"
-      },
-      "537": {
-        "status": "u",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Has joined Swansea City on loan for the rest of the season",
-        "news_updated": "2026-08-29T00:34:52.425076Z"
-      },
-      "538": {
-        "status": "u",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Has joined KV Mechelen on loan for the rest of the season",
-        "news_updated": "2026-08-12T14:08:03.081789Z"
-      },
-      "540": {
-        "status": "u",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Has joined Konyaspor permanently",
-        "news_updated": "2026-08-12T14:08:03.097784Z"
-      },
-      "543": {
-        "status": "i",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Muscular injury - Unknown return date",
-        "news_updated": "2026-11-01T08:30:09.264068Z"
-      },
-      "544": {
-        "status": "d",
-        "chance_next": 75,
-        "chance_this": null,
-        "news": "Calf injury - 75% chance of playing",
-        "news_updated": "2026-11-08T14:30:09.504002Z"
-      },
-      "546": {
-        "status": "u",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Has joined Ajax on loan for the rest of the season",
-        "news_updated": "2026-08-20T14:00:08.416985Z"
-      },
-      "547": {
-        "status": "i",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Knee injury - Unknown return date",
-        "news_updated": "2026-09-09T14:00:08.462705Z"
-      },
-      "552": {
-        "status": "d",
-        "chance_next": 75,
-        "chance_this": 100,
-        "news": "Muscular injury - 75% chance of playing",
-        "news_updated": "2026-11-10T11:30:10.818854Z"
-      },
-      "560": {
-        "status": "i",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Ankle injury - Unknown return date",
-        "news_updated": "2026-09-17T14:00:26.419938Z"
-      },
-      "561": {
-        "status": "i",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Groin injury - Unknown return date",
-        "news_updated": "2026-11-05T18:30:08.257672Z"
-      },
-      "562": {
-        "status": "u",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Has joined Valencia on loan for the rest of the season",
-        "news_updated": "2026-08-25T14:04:09.529320Z"
-      },
-      "567": {
-        "status": "d",
-        "chance_next": 75,
-        "chance_this": null,
-        "news": "Thigh injury - 75% chance of playing",
-        "news_updated": "2026-11-15T17:00:06.045512Z"
-      },
-      "573": {
-        "status": "i",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Ankle injury - Unknown return date",
-        "news_updated": "2026-11-05T21:30:08.441541Z"
-      },
-      "575": {
-        "status": "i",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Calf injury - Expected back 21 Nov",
-        "news_updated": "2026-09-21T13:30:09.030724Z"
-      },
-      "578": {
-        "status": "i",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Ankle injury - Unknown return date",
-        "news_updated": "2026-09-11T18:00:09.154412Z"
-      },
-      "596": {
-        "status": "i",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Hamstring injury - Expected back 2 Jan",
-        "news_updated": "2026-10-10T18:00:10.750593Z"
-      },
-      "601": {
-        "status": "u",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Has joined Huddersfield Town on loan for the rest of the season",
-        "news_updated": "2026-09-02T16:04:17.524642Z"
-      },
-      "606": {
-        "status": "u",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Has joined Oxford United on loan until January",
-        "news_updated": "2026-09-04T12:35:39.820426Z"
-      },
-      "609": {
-        "status": "u",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "has joined Arouca on loan for the rest of the seaon.",
-        "news_updated": "2026-09-11T14:41:57.406766Z"
-      },
-      "610": {
-        "status": "u",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "has joined  Real Salt Lake on loan for the rest of the seaon.",
-        "news_updated": "2026-08-28T11:30:08.336405Z"
-      },
-      "611": {
-        "status": "d",
-        "chance_next": 50,
-        "chance_this": 50,
-        "news": "Hamstring injury - 50% chance of playing",
-        "news_updated": "2026-10-17T19:30:10.120990Z"
-      },
-      "613": {
-        "status": "d",
-        "chance_next": 75,
-        "chance_this": null,
-        "news": "Unspecified injury - 75% chance of playing",
-        "news_updated": "2026-11-14T15:00:05.225678Z"
-      },
-      "624": {
-        "status": "u",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Has joined Middlesbrough on loan for the rest of the season",
-        "news_updated": "2026-09-02T15:38:15.552951Z"
-      },
-      "632": {
-        "status": "d",
-        "chance_next": 75,
-        "chance_this": 100,
-        "news": "Hip injury - 75% chance of playing",
-        "news_updated": "2026-11-14T15:00:05.235535Z"
-      },
-      "641": {
-        "status": "i",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Back injury - Unknown return date",
-        "news_updated": "2026-09-09T10:00:08.919489Z"
-      },
-      "652": {
-        "status": "i",
-        "chance_next": 0,
-        "chance_this": 0,
-        "news": "Hamstring injury - Expected back 8 Nov",
-        "news_updated": "2026-09-04T11:30:08.661589Z"
-      }
-    },
     "2026-11-15T22:00:38+00:00": {
       "12": {
         "status": "i",
@@ -330020,6 +328667,1464 @@
         "news": "Ankle injury - Unknown return date",
         "news_updated": "2026-12-15T19:00:06.448648Z"
       }
+    },
+    "2027-01-02T17:23:35+00:00": {
+      "7": {
+        "status": "d",
+        "chance_next": 75,
+        "chance_this": null,
+        "news": "Unspecified injury - 75% chance of playing",
+        "news_updated": "2027-01-02T15:00:07.184746Z"
+      },
+      "9": {
+        "status": "d",
+        "chance_next": 75,
+        "chance_this": 100,
+        "news": "Foot injury - 75% chance of playing",
+        "news_updated": "2027-01-02T15:00:07.201875Z"
+      },
+      "18": {
+        "status": "u",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Has joined Al Hilal permanently",
+        "news_updated": "2026-09-04T12:34:46.738449Z"
+      },
+      "21": {
+        "status": "i",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Achilles injury - Unknown return date",
+        "news_updated": "2026-12-01T14:30:05.394959Z"
+      },
+      "22": {
+        "status": "u",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Has joined Borussia Dortmund on loan for the rest of the season",
+        "news_updated": "2026-09-02T16:01:07.058827Z"
+      },
+      "23": {
+        "status": "u",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Has joined Hamburger SV permanently",
+        "news_updated": "2026-09-02T16:00:28.446370Z"
+      },
+      "24": {
+        "status": "u",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "has departed the club as a free agent.",
+        "news_updated": "2026-08-29T00:33:08.556767Z"
+      },
+      "27": {
+        "status": "u",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Has joined FC Barcelona permanently",
+        "news_updated": "2026-09-02T16:00:28.475184Z"
+      },
+      "30": {
+        "status": "u",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Has joined Paris Saint-Germain permanently",
+        "news_updated": "2026-08-10T14:03:30.089007Z"
+      },
+      "33": {
+        "status": "s",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Suspended until 16 Jan",
+        "news_updated": "2026-12-30T21:00:06.391617Z"
+      },
+      "38": {
+        "status": "u",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Has joined Getafe on loan for the rest of the season",
+        "news_updated": "2026-10-21T13:24:48.628998Z"
+      },
+      "39": {
+        "status": "u",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Has joined Rangers on loan for the rest of the season",
+        "news_updated": "2026-08-19T13:56:46.385411Z"
+      },
+      "43": {
+        "status": "d",
+        "chance_next": 75,
+        "chance_this": 100,
+        "news": "Knee injury - 75% chance of playing",
+        "news_updated": "2027-01-02T14:30:06.951504Z"
+      },
+      "44": {
+        "status": "u",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Has joined Olympiakos permanently",
+        "news_updated": "2026-09-04T12:35:14.472260Z"
+      },
+      "48": {
+        "status": "i",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Knee injury - Unknown return date",
+        "news_updated": "2026-07-23T12:01:23.352497Z"
+      },
+      "49": {
+        "status": "u",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Has joined Bolton Wanderers on loan for the rest of the season",
+        "news_updated": "2026-08-17T13:52:28.532616Z"
+      },
+      "55": {
+        "status": "u",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Has joined Al Hilal permanently",
+        "news_updated": "2026-09-01T13:15:16.698799Z"
+      },
+      "59": {
+        "status": "u",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Has joined MK Dons permanently",
+        "news_updated": "2026-08-27T14:53:48.692835Z"
+      },
+      "72": {
+        "status": "i",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Concussion - Expected back 5 Jan",
+        "news_updated": "2026-12-31T16:00:06.890055Z"
+      },
+      "75": {
+        "status": "s",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Suspended until 5 Jan",
+        "news_updated": "2026-12-30T20:30:06.148546Z"
+      },
+      "76": {
+        "status": "i",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Hamstring injury - Unknown return date",
+        "news_updated": "2026-10-23T11:30:09.133819Z"
+      },
+      "80": {
+        "status": "u",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Has joined Getafe permanently",
+        "news_updated": "2026-08-14T14:14:21.881112Z"
+      },
+      "84": {
+        "status": "i",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Knee injury - Unknown return date",
+        "news_updated": "2026-11-16T19:00:05.204970Z"
+      },
+      "89": {
+        "status": "i",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Hip injury - Unknown return date",
+        "news_updated": "2026-10-27T16:30:09.444144Z"
+      },
+      "90": {
+        "status": "i",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Hamstring injury - Unknown return date",
+        "news_updated": "2026-11-17T11:00:05.107723Z"
+      },
+      "93": {
+        "status": "i",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Ankle injury - Unknown return date",
+        "news_updated": "2026-12-11T15:00:06.153300Z"
+      },
+      "97": {
+        "status": "i",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Knock - Unknown return date",
+        "news_updated": "2026-12-29T14:30:06.694813Z"
+      },
+      "108": {
+        "status": "i",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Hamstring injury - Unknown return date",
+        "news_updated": "2026-11-28T16:30:05.448452Z"
+      },
+      "116": {
+        "status": "i",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Hip injury - Unknown return date",
+        "news_updated": "2026-11-29T14:30:05.705898Z"
+      },
+      "118": {
+        "status": "u",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Has joined Burnley permanently",
+        "news_updated": "2026-09-02T15:38:15.529699Z"
+      },
+      "121": {
+        "status": "i",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Hamstring injury - Unknown return date",
+        "news_updated": "2026-07-24T18:30:10.661894Z"
+      },
+      "128": {
+        "status": "u",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Has joined Elche on loan for the rest of the season",
+        "news_updated": "2026-08-10T14:03:07.561436Z"
+      },
+      "131": {
+        "status": "i",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Hamstring injury - Expected back 1 Feb",
+        "news_updated": "2026-11-03T22:00:07.995956Z"
+      },
+      "132": {
+        "status": "u",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Has joined Leicester City on loan for the rest of the season",
+        "news_updated": "2026-08-17T13:53:19.019938Z"
+      },
+      "133": {
+        "status": "u",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Has joined Leicester City on loan for the rest of the season",
+        "news_updated": "2026-08-03T14:05:44.459483Z"
+      },
+      "135": {
+        "status": "i",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Unspecified injury - Unknown return date",
+        "news_updated": "2026-09-10T13:00:08.617941Z"
+      },
+      "136": {
+        "status": "d",
+        "chance_next": 75,
+        "chance_this": 75,
+        "news": "Unspecified injury - 75% chance of playing",
+        "news_updated": "2026-12-30T23:30:06.123149Z"
+      },
+      "137": {
+        "status": "i",
+        "chance_next": 0,
+        "chance_this": 50,
+        "news": "Lack of match fitness - Expected back 5 Jan",
+        "news_updated": "2026-07-23T12:01:23.432796Z"
+      },
+      "139": {
+        "status": "i",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Ankle injury - Unknown return date",
+        "news_updated": "2026-07-23T12:01:23.448357Z"
+      },
+      "140": {
+        "status": "u",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Has joined Como on loan for the rest of the season",
+        "news_updated": "2026-09-02T16:20:41.841936Z"
+      },
+      "141": {
+        "status": "u",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Has joined RC Strasbourg on loan for the rest of the season",
+        "news_updated": "2026-08-12T14:07:02.607115Z"
+      },
+      "142": {
+        "status": "i",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Knee injury - Unknown return date",
+        "news_updated": "2026-10-10T13:30:08.699019Z"
+      },
+      "143": {
+        "status": "u",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Has joined Como permanently",
+        "news_updated": "2026-08-10T14:03:50.769483Z"
+      },
+      "146": {
+        "status": "u",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Has joined Napoli on loan for the rest of the season",
+        "news_updated": "2026-08-25T14:03:47.079414Z"
+      },
+      "147": {
+        "status": "i",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Calf injury - Expected back 6 Jan",
+        "news_updated": "2026-12-14T21:30:06.083509Z"
+      },
+      "148": {
+        "status": "i",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Back injury - Unknown return date",
+        "news_updated": "2026-10-29T22:00:09.909621Z"
+      },
+      "150": {
+        "status": "u",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Has joined Real Sociedad on loan for the rest of the season",
+        "news_updated": "2026-08-29T00:34:23.077418Z"
+      },
+      "152": {
+        "status": "i",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Unspecified injury - Unknown return date",
+        "news_updated": "2026-12-29T14:00:06.433547Z"
+      },
+      "163": {
+        "status": "u",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Has joined RC Strasbourg on loan for the rest of the season",
+        "news_updated": "2026-09-02T16:20:41.865225Z"
+      },
+      "167": {
+        "status": "s",
+        "chance_next": 0,
+        "chance_this": 100,
+        "news": "Suspended until 16 Jan",
+        "news_updated": "2027-01-02T17:00:06.029684Z"
+      },
+      "168": {
+        "status": "u",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Has joined RB Leipzig permanently",
+        "news_updated": "2026-09-01T13:24:48.857362Z"
+      },
+      "170": {
+        "status": "i",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Hamstring injury - Unknown return date",
+        "news_updated": "2026-12-12T18:00:05.679898Z"
+      },
+      "171": {
+        "status": "u",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "not included in squad.",
+        "news_updated": "2026-09-02T15:44:14.839336Z"
+      },
+      "174": {
+        "status": "u",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Has joined Sheffield United on loan for the rest of the season",
+        "news_updated": "2026-09-02T16:21:03.612394Z"
+      },
+      "180": {
+        "status": "i",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Knee injury - Unknown return date",
+        "news_updated": "2026-08-27T14:56:28.718566Z"
+      },
+      "181": {
+        "status": "u",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Has joined Academico de Viseu on loan for the rest of the season",
+        "news_updated": "2026-08-29T00:35:59.980316Z"
+      },
+      "187": {
+        "status": "i",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Ankle injury - Unknown return date",
+        "news_updated": "2026-09-10T18:30:08.877110Z"
+      },
+      "191": {
+        "status": "u",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Has joined Burton Albion on loan for the rest of the season",
+        "news_updated": "2026-09-02T15:44:14.868001Z"
+      },
+      "192": {
+        "status": "u",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Has joined Oxford United on loan for the rest of the season",
+        "news_updated": "2026-08-29T00:35:59.998520Z"
+      },
+      "196": {
+        "status": "u",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Has joined Shabab Al-Ahli Dubai permanently",
+        "news_updated": "2026-08-17T13:53:55.791223Z"
+      },
+      "197": {
+        "status": "u",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Has joined KVC Westerlo on loan for the rest of the season",
+        "news_updated": "2026-07-28T12:58:50.001768Z"
+      },
+      "205": {
+        "status": "u",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Has joined FC Cologne on loan for the rest of the season",
+        "news_updated": "2026-09-02T16:03:25.710518Z"
+      },
+      "206": {
+        "status": "i",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Knee injury - Unknown return date",
+        "news_updated": "2026-08-22T18:00:07.352049Z"
+      },
+      "208": {
+        "status": "i",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Groin injury - Unknown return date",
+        "news_updated": "2026-10-27T10:30:09.385934Z"
+      },
+      "214": {
+        "status": "s",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Suspended until 6 Jan",
+        "news_updated": "2026-12-30T20:00:06.928679Z"
+      },
+      "215": {
+        "status": "u",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Has joined Stoke City permanently",
+        "news_updated": "2026-09-02T15:41:07.346849Z"
+      },
+      "216": {
+        "status": "u",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Has joined Millwall on loan for the rest of the season",
+        "news_updated": "2026-09-02T15:41:07.376544Z"
+      },
+      "217": {
+        "status": "u",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Has joined Alverca on loan for the rest of the season",
+        "news_updated": "2026-09-11T14:42:19.322912Z"
+      },
+      "218": {
+        "status": "d",
+        "chance_next": 75,
+        "chance_this": 75,
+        "news": "Unspecified injury - 75% chance of playing",
+        "news_updated": "2026-12-18T16:00:07.962804Z"
+      },
+      "219": {
+        "status": "u",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "has joined  Kasimpasa on loan for the rest of the seaon.",
+        "news_updated": "2026-09-10T09:12:47.224598Z"
+      },
+      "220": {
+        "status": "u",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Has joined Bristol City on loan for the rest of the season",
+        "news_updated": "2026-08-12T14:08:46.501813Z"
+      },
+      "223": {
+        "status": "i",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Hamstring injury - Unknown return date",
+        "news_updated": "2026-12-20T16:00:07.049290Z"
+      },
+      "225": {
+        "status": "u",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "has returned to Getafe CF",
+        "news_updated": "2026-07-23T12:18:56.275922Z"
+      },
+      "230": {
+        "status": "d",
+        "chance_next": 75,
+        "chance_this": 100,
+        "news": "Knee injury - 75% chance of playing",
+        "news_updated": "2027-01-01T21:30:06.382611Z"
+      },
+      "233": {
+        "status": "s",
+        "chance_next": 0,
+        "chance_this": 100,
+        "news": "Suspended until 16 Jan",
+        "news_updated": "2027-01-01T21:30:06.390793Z"
+      },
+      "234": {
+        "status": "u",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Has joined Torino permanently",
+        "news_updated": "2026-09-02T16:05:23.326971Z"
+      },
+      "235": {
+        "status": "u",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Has joined Malaga on loan for the rest of the season",
+        "news_updated": "2026-09-01T13:23:16.934847Z"
+      },
+      "240": {
+        "status": "i",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Hamstring injury - Unknown return date",
+        "news_updated": "2026-11-22T15:00:05.901794Z"
+      },
+      "244": {
+        "status": "s",
+        "chance_next": 0,
+        "chance_this": 100,
+        "news": "Suspended until 16 Jan",
+        "news_updated": "2027-01-01T22:00:07.060722Z"
+      },
+      "247": {
+        "status": "d",
+        "chance_next": 75,
+        "chance_this": 100,
+        "news": "Achilles injury - 75% chance of playing",
+        "news_updated": "2027-01-01T22:00:07.074261Z"
+      },
+      "248": {
+        "status": "u",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Has joined Fiorentina permanently",
+        "news_updated": "2026-09-02T16:05:23.357221Z"
+      },
+      "251": {
+        "status": "i",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Achilles injury - Unknown return date",
+        "news_updated": "2026-11-20T11:30:05.525769Z"
+      },
+      "252": {
+        "status": "u",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Has joined York City on loan for the rest of the season",
+        "news_updated": "2026-09-01T13:25:11.231240Z"
+      },
+      "264": {
+        "status": "i",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Groin injury - Expected back 16 Jan",
+        "news_updated": "2026-11-28T23:00:06.007355Z"
+      },
+      "267": {
+        "status": "d",
+        "chance_next": 50,
+        "chance_this": 50,
+        "news": "Hamstring injury - 50% chance of playing",
+        "news_updated": "2026-12-30T22:00:06.659890Z"
+      },
+      "268": {
+        "status": "i",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Ankle injury - Expected back 16 Jan",
+        "news_updated": "2026-12-06T17:00:06.555944Z"
+      },
+      "269": {
+        "status": "i",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Thigh injury - Unknown return date",
+        "news_updated": "2026-12-06T14:30:06.458086Z"
+      },
+      "275": {
+        "status": "u",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Has joined Grimsby Town on loan for the rest of the season",
+        "news_updated": "2026-07-29T13:00:27.959925Z"
+      },
+      "276": {
+        "status": "u",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Has joined Colchester United on loan for the rest of the season",
+        "news_updated": "2026-08-17T13:50:27.125537Z"
+      },
+      "281": {
+        "status": "u",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Has joined Genoa permanently",
+        "news_updated": "2026-09-02T16:09:06.479140Z"
+      },
+      "283": {
+        "status": "u",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Has joined Newport County on loan until January",
+        "news_updated": "2026-08-02T09:00:11.038361Z"
+      },
+      "287": {
+        "status": "u",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Has joined Birmingham on loan for the rest of the season",
+        "news_updated": "2026-09-02T15:36:41.038103Z"
+      },
+      "291": {
+        "status": "i",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Knee injury - Unknown return date",
+        "news_updated": "2026-07-23T12:01:23.532635Z"
+      },
+      "293": {
+        "status": "u",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Has joined Portsmouth permanently",
+        "news_updated": "2026-08-12T14:08:23.542043Z"
+      },
+      "295": {
+        "status": "i",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Thigh injury - Unknown return date",
+        "news_updated": "2026-12-14T21:30:06.231567Z"
+      },
+      "296": {
+        "status": "u",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Has joined Omonoia FC permanently",
+        "news_updated": "2026-09-11T14:42:38.120231Z"
+      },
+      "298": {
+        "status": "u",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Has joined Konyaspor permanently",
+        "news_updated": "2026-08-17T13:50:27.145733Z"
+      },
+      "299": {
+        "status": "u",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Has joined Sheffield Wednesday on loan for the rest of the season",
+        "news_updated": "2026-08-03T14:05:20.234842Z"
+      },
+      "307": {
+        "status": "u",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Has joined Stoke City on loan for the rest of the season",
+        "news_updated": "2026-09-04T12:36:56.236331Z"
+      },
+      "308": {
+        "status": "i",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Knee injury - Unknown return date",
+        "news_updated": "2026-12-04T14:30:06.267186Z"
+      },
+      "311": {
+        "status": "u",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Has joined Leicester City permanently",
+        "news_updated": "2026-08-10T14:02:47.597478Z"
+      },
+      "314": {
+        "status": "u",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Has joined Lincoln City on loan until January",
+        "news_updated": "2026-09-02T16:04:17.497385Z"
+      },
+      "317": {
+        "status": "u",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Has joined Stoke City permanently",
+        "news_updated": "2026-08-21T13:06:08.606019Z"
+      },
+      "319": {
+        "status": "u",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Has joined Derby County on loan for the rest of the season",
+        "news_updated": "2026-08-17T13:51:41.713979Z"
+      },
+      "322": {
+        "status": "u",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Has joined Sheffield Wednesday on loan for the rest of the season",
+        "news_updated": "2026-08-27T14:54:10.215357Z"
+      },
+      "326": {
+        "status": "u",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Has joined Torino on loan for the rest of the season",
+        "news_updated": "2026-09-01T13:12:39.210133Z"
+      },
+      "333": {
+        "status": "u",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Has joined Hamburg SV on loan for the rest of the season",
+        "news_updated": "2026-08-19T13:56:14.645970Z"
+      },
+      "337": {
+        "status": "i",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Foot injury - Unknown return date",
+        "news_updated": "2026-12-11T13:30:06.410658Z"
+      },
+      "341": {
+        "status": "u",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Has joined ACF Fiorentina on loan for the rest of the season",
+        "news_updated": "2026-09-02T16:04:47.189648Z"
+      },
+      "342": {
+        "status": "u",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Has joined New England Revolution permanently",
+        "news_updated": "2026-07-28T12:59:09.492431Z"
+      },
+      "348": {
+        "status": "u",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Has joined West Ham United on loan for the rest of the season",
+        "news_updated": "2026-08-19T13:56:14.666726Z"
+      },
+      "349": {
+        "status": "i",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Knee injury - Unknown return date",
+        "news_updated": "2026-07-29T18:00:10.338170Z"
+      },
+      "353": {
+        "status": "u",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Has joined TSV Hartberg on loan for the rest of the season",
+        "news_updated": "2026-08-18T14:11:18.638344Z"
+      },
+      "354": {
+        "status": "i",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Knee injury - Unknown return date",
+        "news_updated": "2026-07-29T18:00:10.351066Z"
+      },
+      "356": {
+        "status": "d",
+        "chance_next": 25,
+        "chance_this": 25,
+        "news": "Knee injury - 25% chance of playing",
+        "news_updated": "2026-12-10T07:00:06.082425Z"
+      },
+      "360": {
+        "status": "i",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Knee injury - Unknown return date",
+        "news_updated": "2026-07-23T12:01:23.565711Z"
+      },
+      "365": {
+        "status": "u",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Has joined St Mirren on loan for the rest of the season",
+        "news_updated": "2026-08-26T14:05:26.748768Z"
+      },
+      "367": {
+        "status": "d",
+        "chance_next": 75,
+        "chance_this": 75,
+        "news": "Unspecified injury - 75% chance of playing",
+        "news_updated": "2026-12-26T17:30:06.817852Z"
+      },
+      "371": {
+        "status": "d",
+        "chance_next": 50,
+        "chance_this": 50,
+        "news": "Foot injury - 50% chance of playing",
+        "news_updated": "2026-11-03T17:00:09.626695Z"
+      },
+      "373": {
+        "status": "u",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Has joined Internazionale permanently",
+        "news_updated": "2026-08-16T18:30:07.426408Z"
+      },
+      "374": {
+        "status": "i",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Muscular injury - Expected back 30 Jan",
+        "news_updated": "2026-12-15T15:30:05.386794Z"
+      },
+      "376": {
+        "status": "u",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Has joined Celta Vigo permanently",
+        "news_updated": "2026-07-23T12:01:23.628373Z"
+      },
+      "380": {
+        "status": "i",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Achilles injury - Unknown return date",
+        "news_updated": "2026-07-23T12:01:23.643771Z"
+      },
+      "383": {
+        "status": "u",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Has joined Valencia on loan for the rest of the season",
+        "news_updated": "2026-09-02T16:05:49.104326Z"
+      },
+      "394": {
+        "status": "u",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Has joined Burnley on loan for the rest of the season",
+        "news_updated": "2026-08-18T14:11:56.324656Z"
+      },
+      "401": {
+        "status": "n",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Ineligible to face parent club - Expected back 6 Jan",
+        "news_updated": "2026-12-29T22:00:07.320463Z"
+      },
+      "402": {
+        "status": "u",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Has joined Barcelona permanently",
+        "news_updated": "2026-07-23T12:01:23.675537Z"
+      },
+      "403": {
+        "status": "i",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Hamstring injury - Unknown return date",
+        "news_updated": "2026-11-21T17:30:05.822258Z"
+      },
+      "404": {
+        "status": "u",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Has joined Al Qadsiah permanently",
+        "news_updated": "2026-08-20T14:02:58.154273Z"
+      },
+      "406": {
+        "status": "i",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Unspecified injury - Unknown return date",
+        "news_updated": "2026-12-05T21:30:05.970410Z"
+      },
+      "407": {
+        "status": "u",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Has joined Benfica on loan for the rest of the season",
+        "news_updated": "2026-09-03T15:41:24.710479Z"
+      },
+      "408": {
+        "status": "u",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Has joined Sheffield United on loan for the rest of the season",
+        "news_updated": "2026-08-18T14:11:56.348781Z"
+      },
+      "409": {
+        "status": "u",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "has joined West Ham on loan for the rest of the seaon.",
+        "news_updated": "2026-09-03T10:34:10.733520Z"
+      },
+      "410": {
+        "status": "u",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Has joined Swansea City on loan for the rest of the season",
+        "news_updated": "2026-09-02T16:02:01.136760Z"
+      },
+      "413": {
+        "status": "u",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Has joined Celta Vigo on loan for the rest of the season",
+        "news_updated": "2026-08-10T14:02:28.608415Z"
+      },
+      "416": {
+        "status": "d",
+        "chance_next": 25,
+        "chance_this": 25,
+        "news": "Unspecified injury - 25% chance of playing",
+        "news_updated": "2026-12-13T19:00:06.276940Z"
+      },
+      "420": {
+        "status": "i",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Hamstring injury - Unknown return date",
+        "news_updated": "2026-12-05T17:00:06.700257Z"
+      },
+      "421": {
+        "status": "d",
+        "chance_next": 75,
+        "chance_this": 100,
+        "news": "Illness - 75% chance of playing",
+        "news_updated": "2027-01-02T12:30:07.425005Z"
+      },
+      "423": {
+        "status": "d",
+        "chance_next": 75,
+        "chance_this": 100,
+        "news": "Illness - 75% chance of playing",
+        "news_updated": "2027-01-02T12:30:07.440243Z"
+      },
+      "425": {
+        "status": "u",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Has joined Lausanne-Sport permanently",
+        "news_updated": "2026-08-18T14:12:31.904433Z"
+      },
+      "428": {
+        "status": "d",
+        "chance_next": 50,
+        "chance_this": 50,
+        "news": "Unspecified injury - 50% chance of playing",
+        "news_updated": "2026-12-27T16:30:06.882567Z"
+      },
+      "430": {
+        "status": "i",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Unspecified injury - Unknown return date",
+        "news_updated": "2026-12-29T16:30:06.227838Z"
+      },
+      "433": {
+        "status": "i",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Knee injury - Unknown return date",
+        "news_updated": "2026-07-23T12:01:23.706702Z"
+      },
+      "436": {
+        "status": "u",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Has joined West Brom permanently",
+        "news_updated": "2026-09-01T13:16:48.584385Z"
+      },
+      "439": {
+        "status": "i",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Shin injury - Unknown return date",
+        "news_updated": "2026-09-20T19:30:08.505755Z"
+      },
+      "441": {
+        "status": "u",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Has joined Willem II on loan for the rest of the season",
+        "news_updated": "2026-09-14T16:12:42.090874Z"
+      },
+      "444": {
+        "status": "i",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Hamstring injury - Unknown return date",
+        "news_updated": "2026-09-10T16:00:09.127466Z"
+      },
+      "448": {
+        "status": "s",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Suspended until 16 Jan",
+        "news_updated": "2026-12-30T21:30:06.388726Z"
+      },
+      "450": {
+        "status": "i",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Hamstring injury - Unknown return date",
+        "news_updated": "2026-12-06T14:30:06.617747Z"
+      },
+      "451": {
+        "status": "u",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Has joined FC Kaiserslautern on loan for the rest of the season",
+        "news_updated": "2026-08-12T14:05:29.224600Z"
+      },
+      "455": {
+        "status": "d",
+        "chance_next": 75,
+        "chance_this": 75,
+        "news": "Illness - 75% chance of playing",
+        "news_updated": "2026-12-29T19:00:06.689901Z"
+      },
+      "463": {
+        "status": "u",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Has joined Juventus on loan for the rest of the season",
+        "news_updated": "2026-09-02T16:07:16.549304Z"
+      },
+      "466": {
+        "status": "u",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Has joined Wolves on loan for the rest of the season",
+        "news_updated": "2026-09-04T12:37:43.515176Z"
+      },
+      "470": {
+        "status": "u",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Has joined West Ham on loan for the rest of the season",
+        "news_updated": "2026-09-02T16:19:54.503286Z"
+      },
+      "471": {
+        "status": "d",
+        "chance_next": 75,
+        "chance_this": 75,
+        "news": "Ankle injury - 75% chance of playing",
+        "news_updated": "2026-12-31T15:30:07.132035Z"
+      },
+      "475": {
+        "status": "i",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Knee injury - Unknown return date",
+        "news_updated": "2026-07-23T12:01:23.816304Z"
+      },
+      "477": {
+        "status": "u",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Has joined Southampton on loan for the rest of the season",
+        "news_updated": "2026-09-02T16:19:54.536676Z"
+      },
+      "479": {
+        "status": "u",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Has joined Charlton Athletic on loan for the rest of the season",
+        "news_updated": "2026-09-01T13:16:05.383880Z"
+      },
+      "483": {
+        "status": "d",
+        "chance_next": 25,
+        "chance_this": 25,
+        "news": "Hip injury - 25% chance of playing",
+        "news_updated": "2026-12-30T20:00:07.158787Z"
+      },
+      "484": {
+        "status": "u",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Has joined AC Milan on loan for the rest of the season",
+        "news_updated": "2026-09-01T13:23:52.340206Z"
+      },
+      "485": {
+        "status": "u",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Has joined Lille on loan for the rest of the season",
+        "news_updated": "2026-08-27T14:53:03.381941Z"
+      },
+      "492": {
+        "status": "i",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Ankle injury - Unknown return date",
+        "news_updated": "2026-11-21T16:30:05.778377Z"
+      },
+      "494": {
+        "status": "u",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Has joined Juventus on loan for the rest of the season",
+        "news_updated": "2026-08-19T13:55:33.193962Z"
+      },
+      "495": {
+        "status": "i",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Calf injury - Unknown return date",
+        "news_updated": "2026-12-29T16:30:06.346531Z"
+      },
+      "497": {
+        "status": "i",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Knee injury - Expected back 3 Jan",
+        "news_updated": "2026-12-28T16:00:06.892853Z"
+      },
+      "500": {
+        "status": "u",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Has joined Atletico Madrid permanently",
+        "news_updated": "2026-08-17T13:49:05.465401Z"
+      },
+      "505": {
+        "status": "u",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Has joined Internazionale permanently",
+        "news_updated": "2026-08-18T14:13:08.454214Z"
+      },
+      "507": {
+        "status": "u",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Has joined Middlesbrough permanently",
+        "news_updated": "2026-08-18T14:13:08.474144Z"
+      },
+      "511": {
+        "status": "u",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Has joined FC Porto on loan for the rest of the season",
+        "news_updated": "2026-09-01T13:24:26.858636Z"
+      },
+      "512": {
+        "status": "d",
+        "chance_next": 75,
+        "chance_this": 75,
+        "news": "Knee injury - 75% chance of playing",
+        "news_updated": "2026-12-29T19:00:06.755876Z"
+      },
+      "513": {
+        "status": "i",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Knee injury - Unknown return date",
+        "news_updated": "2026-07-23T12:01:23.864304Z"
+      },
+      "517": {
+        "status": "i",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Knee injury - Unknown return date",
+        "news_updated": "2026-07-23T12:01:23.879434Z"
+      },
+      "518": {
+        "status": "u",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Has joined Juventus on loan for the rest of the season",
+        "news_updated": "2026-09-02T16:02:43.386849Z"
+      },
+      "523": {
+        "status": "u",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Has joined FC Köln on loan for the rest of the season",
+        "news_updated": "2026-09-04T12:39:48.098158Z"
+      },
+      "527": {
+        "status": "u",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "not included in squad.",
+        "news_updated": "2026-09-04T12:32:39.183614Z"
+      },
+      "528": {
+        "status": "u",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Has joined Leyton Orient permanently",
+        "news_updated": "2026-09-02T16:02:43.413625Z"
+      },
+      "530": {
+        "status": "u",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Has joined Wrexham permanently",
+        "news_updated": "2026-08-12T14:08:03.064533Z"
+      },
+      "535": {
+        "status": "d",
+        "chance_next": 75,
+        "chance_this": 75,
+        "news": "Illness - 75% chance of playing",
+        "news_updated": "2026-11-30T18:00:06.452930Z"
+      },
+      "537": {
+        "status": "u",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Has joined Swansea City on loan for the rest of the season",
+        "news_updated": "2026-08-29T00:34:52.425076Z"
+      },
+      "538": {
+        "status": "u",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Has joined KV Mechelen on loan for the rest of the season",
+        "news_updated": "2026-08-12T14:08:03.081789Z"
+      },
+      "539": {
+        "status": "s",
+        "chance_next": 0,
+        "chance_this": null,
+        "news": "Suspended until 16 Jan",
+        "news_updated": "2027-01-02T17:00:06.388848Z"
+      },
+      "540": {
+        "status": "u",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Has joined Konyaspor permanently",
+        "news_updated": "2026-08-12T14:08:03.097784Z"
+      },
+      "543": {
+        "status": "i",
+        "chance_next": 0,
+        "chance_this": 50,
+        "news": "Unspecified injury - Unknown return date",
+        "news_updated": "2026-12-30T19:00:07.609742Z"
+      },
+      "544": {
+        "status": "i",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Calf injury - Unknown return date",
+        "news_updated": "2026-11-08T14:30:09.504002Z"
+      },
+      "546": {
+        "status": "u",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Has joined Ajax on loan for the rest of the season",
+        "news_updated": "2026-08-20T14:00:08.416985Z"
+      },
+      "549": {
+        "status": "i",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Hamstring injury - Expected back 16 Jan",
+        "news_updated": "2026-12-13T15:00:06.260755Z"
+      },
+      "552": {
+        "status": "i",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Unspecified injury - Unknown return date",
+        "news_updated": "2026-12-20T13:30:07.153216Z"
+      },
+      "558": {
+        "status": "i",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Thigh injury - Unknown return date",
+        "news_updated": "2026-12-01T14:30:05.580941Z"
+      },
+      "560": {
+        "status": "i",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Ankle injury - Unknown return date",
+        "news_updated": "2026-09-17T14:00:26.419938Z"
+      },
+      "561": {
+        "status": "i",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Groin injury - Unknown return date",
+        "news_updated": "2026-11-05T18:30:08.257672Z"
+      },
+      "562": {
+        "status": "u",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Has joined Valencia on loan for the rest of the season",
+        "news_updated": "2026-08-25T14:04:09.529320Z"
+      },
+      "573": {
+        "status": "i",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Ankle injury - Unknown return date",
+        "news_updated": "2026-11-05T21:30:08.441541Z"
+      },
+      "577": {
+        "status": "d",
+        "chance_next": 50,
+        "chance_this": 50,
+        "news": "Calf injury - 50% chance of playing",
+        "news_updated": "2026-12-03T16:30:05.584185Z"
+      },
+      "578": {
+        "status": "i",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Ankle injury - Unknown return date",
+        "news_updated": "2026-09-11T18:00:09.154412Z"
+      },
+      "586": {
+        "status": "i",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Hamstring injury - Expected back 31 Jan",
+        "news_updated": "2026-12-26T19:00:06.575674Z"
+      },
+      "601": {
+        "status": "u",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Has joined Huddersfield Town on loan for the rest of the season",
+        "news_updated": "2026-09-02T16:04:17.524642Z"
+      },
+      "606": {
+        "status": "u",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Has joined Oxford United on loan until January",
+        "news_updated": "2026-09-04T12:35:39.820426Z"
+      },
+      "608": {
+        "status": "i",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Knee injury - Unknown return date",
+        "news_updated": "2026-11-23T14:30:06.034940Z"
+      },
+      "609": {
+        "status": "u",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "has joined Arouca on loan for the rest of the seaon.",
+        "news_updated": "2026-09-11T14:41:57.406766Z"
+      },
+      "610": {
+        "status": "u",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "has joined  Real Salt Lake on loan for the rest of the seaon.",
+        "news_updated": "2026-08-28T11:30:08.336405Z"
+      },
+      "612": {
+        "status": "d",
+        "chance_next": 50,
+        "chance_this": 50,
+        "news": "Unspecified injury - 50% chance of playing",
+        "news_updated": "2026-12-30T23:30:06.572698Z"
+      },
+      "617": {
+        "status": "i",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Unspecified injury - Expected back 16 Jan",
+        "news_updated": "2026-12-13T17:00:05.801147Z"
+      },
+      "619": {
+        "status": "i",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Hamstring injury - Unknown return date",
+        "news_updated": "2026-12-04T14:30:06.538624Z"
+      },
+      "624": {
+        "status": "u",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Has joined Middlesbrough on loan for the rest of the season",
+        "news_updated": "2026-09-02T15:38:15.552951Z"
+      },
+      "633": {
+        "status": "i",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Hamstring injury - Expected back 6 Jan",
+        "news_updated": "2026-12-18T15:00:06.993291Z"
+      },
+      "634": {
+        "status": "i",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Calf injury - Expected back 24 Jan",
+        "news_updated": "2026-12-20T16:00:07.509779Z"
+      },
+      "635": {
+        "status": "d",
+        "chance_next": 50,
+        "chance_this": 50,
+        "news": "Ankle injury - 50% chance of playing",
+        "news_updated": "2026-12-18T15:00:07.016936Z"
+      },
+      "673": {
+        "status": "i",
+        "chance_next": 0,
+        "chance_this": 0,
+        "news": "Ankle injury - Unknown return date",
+        "news_updated": "2026-12-15T19:00:06.448648Z"
+      }
     }
   },
   "official_fpl_draft_rank": {
@@ -330721,7 +330826,7 @@
   },
   "player_rating_previous": {
     "1": {
-      "rating": 78
+      "rating": 79
     },
     "2": {
       "rating": 57
@@ -330730,7 +330835,7 @@
       "rating": 57
     },
     "4": {
-      "rating": 88
+      "rating": 89
     },
     "5": {
       "rating": 68
@@ -330754,7 +330859,7 @@
       "rating": 61
     },
     "12": {
-      "rating": 67
+      "rating": 66
     },
     "13": {
       "rating": 86
@@ -330844,7 +330949,7 @@
       "rating": 74
     },
     "42": {
-      "rating": 45
+      "rating": 46
     },
     "43": {
       "rating": 82
@@ -330856,7 +330961,7 @@
       "rating": 81
     },
     "46": {
-      "rating": 56
+      "rating": 55
     },
     "47": {
       "rating": 72
@@ -330964,7 +331069,7 @@
       "rating": 55
     },
     "82": {
-      "rating": 71
+      "rating": 70
     },
     "83": {
       "rating": 52
@@ -330976,7 +331081,7 @@
       "rating": 79
     },
     "86": {
-      "rating": 77
+      "rating": 78
     },
     "87": {
       "rating": 79
@@ -331036,7 +331141,7 @@
       "rating": 81
     },
     "106": {
-      "rating": 89
+      "rating": 90
     },
     "107": {
       "rating": 52
@@ -331048,7 +331153,7 @@
       "rating": 87
     },
     "110": {
-      "rating": 66
+      "rating": 65
     },
     "111": {
       "rating": 57
@@ -331171,13 +331276,13 @@
       "rating": 49
     },
     "151": {
-      "rating": 67
+      "rating": 68
     },
     "152": {
       "rating": 58
     },
     "153": {
-      "rating": 73
+      "rating": 74
     },
     "154": {
       "rating": 86
@@ -331243,10 +331348,10 @@
       "rating": 37
     },
     "175": {
-      "rating": 69
+      "rating": 66
     },
     "176": {
-      "rating": 63
+      "rating": 59
     },
     "177": {
       "rating": 41
@@ -331264,7 +331369,7 @@
       "rating": 37
     },
     "182": {
-      "rating": 53
+      "rating": 51
     },
     "183": {
       "rating": 75
@@ -331273,7 +331378,7 @@
       "rating": 54
     },
     "185": {
-      "rating": 65
+      "rating": 66
     },
     "186": {
       "rating": 49
@@ -331282,7 +331387,7 @@
       "rating": 37
     },
     "188": {
-      "rating": 72
+      "rating": 73
     },
     "189": {
       "rating": 41
@@ -331321,13 +331426,13 @@
       "rating": 78
     },
     "201": {
-      "rating": 67
+      "rating": 68
     },
     "202": {
       "rating": 73
     },
     "203": {
-      "rating": 63
+      "rating": 64
     },
     "204": {
       "rating": 59
@@ -331396,7 +331501,7 @@
       "rating": 40
     },
     "226": {
-      "rating": 72
+      "rating": 73
     },
     "227": {
       "rating": 45
@@ -331417,7 +331522,7 @@
       "rating": 67
     },
     "233": {
-      "rating": 72
+      "rating": 73
     },
     "234": {
       "rating": 41
@@ -331441,7 +331546,7 @@
       "rating": 48
     },
     "241": {
-      "rating": 56
+      "rating": 62
     },
     "242": {
       "rating": 62
@@ -331468,7 +331573,7 @@
       "rating": 80
     },
     "250": {
-      "rating": 70
+      "rating": 68
     },
     "251": {
       "rating": 37
@@ -331480,7 +331585,7 @@
       "rating": 44
     },
     "254": {
-      "rating": 55
+      "rating": 54
     },
     "255": {
       "rating": 42
@@ -331492,10 +331597,10 @@
       "rating": 69
     },
     "258": {
-      "rating": 64
+      "rating": 63
     },
     "259": {
-      "rating": 67
+      "rating": 66
     },
     "260": {
       "rating": 78
@@ -331513,10 +331618,10 @@
       "rating": 47
     },
     "265": {
-      "rating": 67
+      "rating": 68
     },
     "266": {
-      "rating": 47
+      "rating": 46
     },
     "267": {
       "rating": 55
@@ -331558,7 +331663,7 @@
       "rating": 72
     },
     "280": {
-      "rating": 66
+      "rating": 67
     },
     "281": {
       "rating": 44
@@ -331585,7 +331690,7 @@
       "rating": 48
     },
     "289": {
-      "rating": 68
+      "rating": 70
     },
     "290": {
       "rating": 67
@@ -331618,7 +331723,7 @@
       "rating": 44
     },
     "300": {
-      "rating": 60
+      "rating": 61
     },
     "301": {
       "rating": 40
@@ -331636,7 +331741,7 @@
       "rating": 63
     },
     "306": {
-      "rating": 54
+      "rating": 55
     },
     "307": {
       "rating": 36
@@ -331648,7 +331753,7 @@
       "rating": 41
     },
     "310": {
-      "rating": 50
+      "rating": 51
     },
     "311": {
       "rating": 36
@@ -331657,7 +331762,7 @@
       "rating": 40
     },
     "313": {
-      "rating": 59
+      "rating": 60
     },
     "314": {
       "rating": 36
@@ -331711,7 +331816,7 @@
       "rating": 81
     },
     "331": {
-      "rating": 72
+      "rating": 73
     },
     "332": {
       "rating": 83
@@ -331723,13 +331828,13 @@
       "rating": 83
     },
     "335": {
-      "rating": 81
+      "rating": 80
     },
     "336": {
       "rating": 67
     },
     "337": {
-      "rating": 52
+      "rating": 53
     },
     "338": {
       "rating": 75
@@ -331768,7 +331873,7 @@
       "rating": 50
     },
     "350": {
-      "rating": 81
+      "rating": 82
     },
     "351": {
       "rating": 55
@@ -331795,7 +331900,7 @@
       "rating": 68
     },
     "359": {
-      "rating": 57
+      "rating": 58
     },
     "360": {
       "rating": 50
@@ -331816,7 +331921,7 @@
       "rating": 50
     },
     "366": {
-      "rating": 91
+      "rating": 92
     },
     "367": {
       "rating": 84
@@ -331834,7 +331939,7 @@
       "rating": 63
     },
     "372": {
-      "rating": 82
+      "rating": 83
     },
     "373": {
       "rating": 50
@@ -331843,7 +331948,7 @@
       "rating": 50
     },
     "375": {
-      "rating": 75
+      "rating": 78
     },
     "376": {
       "rating": 50
@@ -331861,7 +331966,7 @@
       "rating": 66
     },
     "381": {
-      "rating": 55
+      "rating": 56
     },
     "382": {
       "rating": 54
@@ -331873,13 +331978,13 @@
       "rating": 69
     },
     "385": {
-      "rating": 83
+      "rating": 84
     },
     "386": {
       "rating": 55
     },
     "387": {
-      "rating": 77
+      "rating": 78
     },
     "388": {
       "rating": 86
@@ -332002,7 +332107,7 @@
       "rating": 83
     },
     "428": {
-      "rating": 71
+      "rating": 70
     },
     "429": {
       "rating": 79
@@ -332053,7 +332158,7 @@
       "rating": 45
     },
     "445": {
-      "rating": 75
+      "rating": 76
     },
     "446": {
       "rating": 52
@@ -332074,7 +332179,7 @@
       "rating": 45
     },
     "452": {
-      "rating": 81
+      "rating": 82
     },
     "453": {
       "rating": 86
@@ -332095,10 +332200,10 @@
       "rating": 60
     },
     "459": {
-      "rating": 68
+      "rating": 69
     },
     "460": {
-      "rating": 63
+      "rating": 64
     },
     "461": {
       "rating": 55
@@ -332125,7 +332230,7 @@
       "rating": 46
     },
     "469": {
-      "rating": 70
+      "rating": 71
     },
     "470": {
       "rating": 41
@@ -332140,7 +332245,7 @@
       "rating": 50
     },
     "474": {
-      "rating": 74
+      "rating": 73
     },
     "475": {
       "rating": 41
@@ -332161,7 +332266,7 @@
       "rating": 84
     },
     "481": {
-      "rating": 89
+      "rating": 88
     },
     "482": {
       "rating": 54
@@ -332176,16 +332281,16 @@
       "rating": 41
     },
     "486": {
-      "rating": 60
+      "rating": 63
     },
     "487": {
-      "rating": 45
+      "rating": 46
     },
     "488": {
       "rating": 62
     },
     "489": {
-      "rating": 52
+      "rating": 53
     },
     "490": {
       "rating": 56
@@ -332221,7 +332326,7 @@
       "rating": 44
     },
     "501": {
-      "rating": 71
+      "rating": 70
     },
     "502": {
       "rating": 65
@@ -332236,7 +332341,7 @@
       "rating": 44
     },
     "506": {
-      "rating": 56
+      "rating": 57
     },
     "507": {
       "rating": 44
@@ -332260,10 +332365,10 @@
       "rating": 53
     },
     "514": {
-      "rating": 60
+      "rating": 61
     },
     "515": {
-      "rating": 80
+      "rating": 81
     },
     "516": {
       "rating": 59
@@ -332335,7 +332440,7 @@
       "rating": 42
     },
     "539": {
-      "rating": 76
+      "rating": 72
     },
     "540": {
       "rating": 42
@@ -332365,7 +332470,7 @@
       "rating": 51
     },
     "549": {
-      "rating": 45
+      "rating": 46
     },
     "550": {
       "rating": 46
@@ -332407,7 +332512,7 @@
       "rating": 36
     },
     "563": {
-      "rating": 52
+      "rating": 53
     },
     "564": {
       "rating": 45
@@ -332425,7 +332530,7 @@
       "rating": 52
     },
     "569": {
-      "rating": 60
+      "rating": 61
     },
     "570": {
       "rating": 49
@@ -332440,7 +332545,7 @@
       "rating": 44
     },
     "574": {
-      "rating": 51
+      "rating": 52
     },
     "575": {
       "rating": 45
@@ -332455,13 +332560,13 @@
       "rating": 44
     },
     "579": {
-      "rating": 71
+      "rating": 70
     },
     "580": {
       "rating": 74
     },
     "581": {
-      "rating": 64
+      "rating": 65
     },
     "582": {
       "rating": 53
@@ -332473,7 +332578,7 @@
       "rating": 58
     },
     "585": {
-      "rating": 60
+      "rating": 61
     },
     "586": {
       "rating": 67
@@ -332530,7 +332635,7 @@
       "rating": 54
     },
     "604": {
-      "rating": 54
+      "rating": 55
     },
     "605": {
       "rating": 52
@@ -332602,7 +332707,7 @@
       "rating": 54
     },
     "628": {
-      "rating": 72
+      "rating": 73
     },
     "629": {
       "rating": 67
@@ -332626,7 +332731,7 @@
       "rating": 50
     },
     "636": {
-      "rating": 69
+      "rating": 70
     },
     "637": {
       "rating": 49
@@ -332638,7 +332743,7 @@
       "rating": 42
     },
     "640": {
-      "rating": 72
+      "rating": 70
     },
     "641": {
       "rating": 52
@@ -332647,7 +332752,7 @@
       "rating": 48
     },
     "643": {
-      "rating": 60
+      "rating": 61
     },
     "644": {
       "rating": 71
@@ -332656,7 +332761,7 @@
       "rating": 48
     },
     "646": {
-      "rating": 56
+      "rating": 57
     },
     "647": {
       "rating": 54
@@ -332686,7 +332791,7 @@
       "rating": 52
     },
     "656": {
-      "rating": 65
+      "rating": 62
     },
     "657": {
       "rating": 52
@@ -534400,10 +534505,6 @@
       "status": "s",
       "news": "Suspended until 16 Jan"
     },
-    "37": {
-      "status": "d",
-      "news": "Hamstring injury - 50% chance of playing"
-    },
     "38": {
       "status": "u",
       "news": "Has joined Getafe on loan for the rest of the season"
@@ -534436,10 +534537,6 @@
       "status": "u",
       "news": "Has joined MK Dons permanently"
     },
-    "60": {
-      "status": "d",
-      "news": "Head injury - 75% chance of playing"
-    },
     "72": {
       "status": "i",
       "news": "Concussion - Expected back 5 Jan"
@@ -534451,10 +534548,6 @@
     "76": {
       "status": "i",
       "news": "Hamstring injury - Unknown return date"
-    },
-    "77": {
-      "status": "d",
-      "news": "Illness - 75% chance of playing"
     },
     "80": {
       "status": "u",
@@ -534479,10 +534572,6 @@
     "97": {
       "status": "i",
       "news": "Knock - Unknown return date"
-    },
-    "104": {
-      "status": "s",
-      "news": "Suspended until 6 Jan"
     },
     "108": {
       "status": "i",
@@ -534571,6 +534660,10 @@
     "163": {
       "status": "u",
       "news": "Has joined RC Strasbourg on loan for the rest of the season"
+    },
+    "167": {
+      "status": "s",
+      "news": "Suspended until 16 Jan"
     },
     "168": {
       "status": "u",
@@ -535091,6 +535184,10 @@
     "538": {
       "status": "u",
       "news": "Has joined KV Mechelen on loan for the rest of the season"
+    },
+    "539": {
+      "status": "s",
+      "news": "Suspended until 16 Jan"
     },
     "540": {
       "status": "u",
